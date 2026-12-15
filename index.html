@@ -1,0 +1,1298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Houston Phone Plug</title>
+<meta name="claude:search" content="A cinematic black-and-red website for a phone repair shop that also drives to customers. A 3D phone gets repaired as you scroll, followed by a swipeable repair shelf, a shop or mobile split, a tilted 3D service map, reviews, hours and booking buttons. Similar to an Apple or supercar product site.">
+<meta name="description" content="Houston Phone Plug: phone, iPad, MacBook and console repair at our shop at 4819 Irvington Blvd, or we come to you anywhere in Houston. Most repairs take about 15 minutes.">
+<meta name="theme-color" content="#060606">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#060606;--card:#121213;--line:rgba(255,255,255,.1);--ink:#f6f5f3;--soft:#cfccc8;--mute:#9a9792;--red:#e3161f;--red2:#ff4d52;--d:"Archivo","Arial Black",Impact,sans-serif;--b:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;--ease:cubic-bezier(.16,1,.3,1);--gut:max(20px,4vw)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;-webkit-text-size-adjust:100%;overflow-x:clip}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--b);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}p{margin:0}
+h1,h2,h3{margin:0;font-family:var(--d);font-weight:900;font-stretch:118%;line-height:.92;letter-spacing:-.025em;text-transform:uppercase}
+h2{font-size:clamp(40px,6.2vw,104px)}
+.w{width:min(1320px,100% - 2*var(--gut));margin-inline:auto}
+.k{display:inline-flex;align-items:center;gap:10px;font:600 14px/1.3 var(--b);color:var(--red2)}
+.k::before{content:"";width:7px;height:7px;background:var(--red);transform:rotate(45deg);flex:none}
+.btn{--h:54px;position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:var(--h);padding:0 26px;border-radius:999px;font:700 15px/1 var(--b);text-decoration:none;white-space:nowrap;border:1.5px solid transparent;background:none;color:var(--ink);cursor:pointer;overflow:hidden;isolation:isolate;transition:transform .45s var(--ease),color .3s,border-color .3s,background-color .3s}
+.btn::before{content:"";position:absolute;inset:-2px;z-index:-1;border-radius:inherit;transform:translateY(102%);transition:transform .55s var(--ease)}
+.btn:hover::before,.btn:focus-visible::before{transform:none}
+.btn.red{background:var(--red);color:#fff}.btn.red::before{background:#fff}.btn.red:hover,.btn.red:focus-visible{color:#060606}
+.btn.ghost{border-color:rgba(255,255,255,.32)}.btn.ghost::before{background:#fff}.btn.ghost:hover,.btn.ghost:focus-visible{color:#060606;border-color:#fff}
+.btn.white{background:#fff;color:#060606}.btn.white::before{background:var(--red)}.btn.white:hover,.btn.white:focus-visible{color:#fff}
+.btn.sm{--h:44px;padding:0 18px;font-size:14px}
+:focus-visible{outline:2px solid var(--red2);outline-offset:3px}
+.js [data-r]{opacity:0;translate:0 44px;transition:opacity 1s var(--ease),translate 1.2s var(--ease)}.js [data-r].in{opacity:1;translate:none}
+.wd{display:inline-block;overflow:hidden;vertical-align:top;padding:.04em .03em .1em;margin:-.04em -.03em -.1em}.js .wd>span{display:inline-block;transform:translateY(115%);transition:transform 1.1s var(--ease)}.js .in .wd>span{transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js [data-r]{opacity:1;translate:none}.js .wd>span{transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.pre{position:fixed;inset:0;z-index:300;display:grid;place-content:center;justify-items:center;gap:30px;background:#060606;clip-path:inset(0 0 0 0);transition:clip-path 1s var(--ease),visibility 0s 1s;animation:preKill .01s 6s forwards}
+.pre img{width:min(230px,52vw);height:auto}
+.pre-bar{width:min(240px,56vw);height:2px;background:rgba(255,255,255,.12);overflow:hidden}
+.pre-bar i{display:block;height:100%;background:var(--red);transform:scaleX(0);transform-origin:left}
+.pre-n{position:absolute;right:var(--gut);bottom:14px;font:900 clamp(60px,13vw,190px)/1 var(--d);font-stretch:125%;color:rgba(255,255,255,.07);font-variant-numeric:tabular-nums}
+.pre.done{clip-path:inset(0 0 100% 0);visibility:hidden}
+@keyframes preKill{to{visibility:hidden;opacity:0}}
+@media (prefers-reduced-motion:reduce){.pre{display:none}}
+.prog{position:fixed;left:0;top:0;right:0;height:2px;z-index:60;background:var(--red);transform:scaleX(0);transform-origin:left;pointer-events:none}
+.cur,.cur-r{position:fixed;left:0;top:0;z-index:250;pointer-events:none;display:none}
+.cur-on .cur,.cur-on .cur-r{display:block}
+.cur-on,.cur-on *{cursor:none!important}
+.cur{width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:#fff;transition:opacity .2s}
+.cur-r{width:40px;height:40px;margin:-20px 0 0 -20px}
+.cur-r i{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(255,255,255,.5);transition:transform .5s var(--ease),background-color .3s,border-color .3s}
+.cur-r.big i{transform:scale(1.6);background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.22)}
+.cur-r.lab i{transform:scale(2.2);background:var(--red);border-color:var(--red)}
+.cur-r b{position:absolute;inset:0;display:grid;place-items:center;font:700 11px var(--b);color:#fff;opacity:0;transition:opacity .25s}
+.cur-r.lab b{opacity:1}
+.cur-r.lab~.cur{opacity:0}
+</style>
+<div class="pre" id="pre" aria-hidden="true"><img src="img/logo.png" alt=""><div class="pre-bar"><i id="preBar"></i></div><span class="pre-n" id="preN">000</span></div>
+<div class="prog" id="prog"></div>
+<div class="cur-r" id="curRing" aria-hidden="true"><i></i><b id="curLbl"></b></div>
+<div class="cur" id="curDot" aria-hidden="true"></div>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;gap:18px;padding:calc(12px + env(safe-area-inset-top)) var(--gut) 12px;border-bottom:1px solid transparent;transition:transform .6s var(--ease),background-color .4s,border-color .4s}
+.nav.solid{background:rgba(6,6,6,.7);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border-color:var(--line)}
+.nav.hide{transform:translateY(-110%)}
+.menu-open .nav{background:transparent;border-color:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}
+.logo img{height:46px;width:auto}
+.links{display:flex;gap:2px;margin:0 auto;padding:5px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.links a{padding:9px 16px;border-radius:999px;font-size:14px;font-weight:500;text-decoration:none;color:var(--soft);transition:background-color .25s,color .25s}
+.links a:hover{background:rgba(255,255,255,.1);color:#fff}
+.stat{display:inline-flex;align-items:center;gap:9px;margin:0;font-size:13px;color:var(--soft);white-space:nowrap}
+.stat i,.openb i{width:8px;height:8px;border-radius:50%;background:#6b6b6b;flex:none}
+.stat.open i,.openb.open i{background:#2bd46b;animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(43,212,107,.55)}100%{box-shadow:0 0 0 10px rgba(43,212,107,0)}}
+.burger{display:none;flex-direction:column;align-items:center;justify-content:center;width:46px;height:46px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(6,6,6,.45);cursor:pointer}
+.burger span{display:block;width:18px;height:2px;background:#fff;transition:transform .5s var(--ease)}
+.burger span+span{margin-top:6px}
+.menu-open .burger span:first-child{transform:translateY(4px) rotate(45deg)}
+.menu-open .burger span+span{transform:translateY(-4px) rotate(-45deg)}
+@media (max-width:1060px){.links,.nav .stat{display:none}.nav .btn{margin-left:auto}.burger{display:flex}}
+@media (max-width:380px){.nav .btn{padding:0 14px}.logo img{height:40px}}
+.menu{position:fixed;inset:0;z-index:45;display:flex;flex-direction:column;justify-content:space-between;gap:30px;padding:calc(100px + env(safe-area-inset-top)) var(--gut) calc(30px + env(safe-area-inset-bottom));background:#060606;clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .8s var(--ease),visibility 0s .8s}
+.menu-open .menu{clip-path:inset(0);visibility:visible;transition:clip-path .8s var(--ease)}
+.menu-open body{overflow:hidden}
+.menu nav{display:grid;gap:6px}
+.menu nav a{font:900 clamp(40px,11vw,72px)/1.04 var(--d);font-stretch:118%;letter-spacing:-.03em;text-transform:uppercase;text-decoration:none;opacity:0;translate:0 40px;transition:opacity .5s,translate .8s var(--ease)}
+.menu-open .menu nav a{opacity:1;translate:none}
+.menu-open .menu nav a:nth-child(2){transition-delay:.05s}.menu-open .menu nav a:nth-child(3){transition-delay:.1s}.menu-open .menu nav a:nth-child(4){transition-delay:.15s}.menu-open .menu nav a:nth-child(5){transition-delay:.2s}
+.menu-f{display:grid;gap:16px;color:var(--soft)}
+.menu-f .btn{justify-self:start}
+</style>
+<header class="nav" id="nav">
+  <a class="logo" href="#top" aria-label="Houston Phone Plug, back to top"><img src="img/logo.png" alt="Houston Phone Plug" width="600" height="458"></a>
+  <nav class="links" aria-label="Main"><a href="#repairs">Repairs</a><a href="#ways">Shop or mobile</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <p class="stat" data-status><i></i><b>Open 7 days a week</b></p>
+  <a class="btn red sm" data-mag href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener">Book a mobile repair</a>
+  <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+<div class="menu" id="menu">
+  <nav aria-label="Menu"><a href="#repairs">Repairs</a><a href="#ways">Shop or mobile</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <div class="menu-f"><p>4819 Irvington Blvd, Houston, TX 77009<br>Call or text 832-819-7912</p><a class="btn red" href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener">Book a mobile repair</a></div>
+</div>
+
+<main>
+
+<style>
+.hero-track{position:relative;height:calc(100vh + 420vh);height:calc(100svh + 420svh)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(60% 55% at 70% 52%,#4a060c,#120304 55%,#060606 80%)}
+.stage::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(6,6,6,.7),rgba(6,6,6,0) 55%)}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fb{display:none}
+.no3d .hero-track{height:auto}
+.no3d .stage{position:relative}
+.no3d #gl,.no3d .hud,.no3d .cue,.no3d .play,.no3d .lb{display:none}
+.no3d .fb{display:block;position:absolute;z-index:1;right:6vw;top:52%;height:min(72vh,640px);width:auto;aspect-ratio:941/1670;object-fit:cover;border-radius:34px;border:1px solid rgba(255,255,255,.14);transform:translateY(-50%) rotate(4deg);box-shadow:0 50px 100px -30px rgba(227,22,31,.55)}
+.ch{position:absolute;z-index:3;left:var(--gut);top:50%;width:min(46vw,720px);transform:translateY(-50%);pointer-events:none}
+.ch.on{pointer-events:auto}
+.ch>*{opacity:0;transform:translateY(32px);transition:opacity .4s,transform .9s var(--ease)}
+.ch.on>*{opacity:1;transform:none;transition:opacity .7s .08s,transform 1s var(--ease) .08s}
+.ch.on>*+*{transition-delay:.18s}
+.ch .k{margin-bottom:20px}
+.ch .t{font:900 clamp(36px,4.4vw,78px)/.92 var(--d);font-stretch:114%;letter-spacing:-.03em;text-transform:uppercase}
+.ch .t.big{font-size:clamp(46px,6vw,108px)}
+.ch .s{max-width:440px;margin-top:22px;font-size:clamp(16px,1.25vw,19px);color:var(--soft)}
+.ch .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.h1{font-size:clamp(54px,7.6vw,138px);font-stretch:116%;line-height:.86;letter-spacing:-.035em}
+.h1 .ln{display:block;overflow:hidden;padding-bottom:.07em;margin-bottom:-.07em}
+.h1 .ln>span{display:block;transition:transform 1.3s var(--ease)}
+.h1 .ln+.ln>span{transition-delay:.12s}
+.h1 em{font-style:italic}
+.js:not(.ready) .h1 .ln>span{transform:translateY(112%)}
+.lb{position:absolute;left:0;top:0;z-index:3;pointer-events:none;padding:7px 12px;border-radius:999px;font:600 12px/1 var(--b);white-space:nowrap;background:rgba(6,6,6,.75);border:1px solid rgba(227,22,31,.75);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);opacity:0;transition:opacity .35s}
+.lb::before{content:"";position:absolute;right:100%;top:50%;width:24px;height:1px;background:rgba(227,22,31,.9)}
+.hud{position:absolute;z-index:3;left:var(--gut);right:var(--gut);bottom:calc(26px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;opacity:0;transition:opacity .4s;pointer-events:none}
+.hud.on{opacity:1}
+.hud div{font-size:12px;color:var(--mute);transition:color .3s}
+.hud div.act{color:#fff}
+.hud i{display:block;height:2px;margin-bottom:10px;background:rgba(255,255,255,.15);overflow:hidden}
+.hud b{display:block;height:100%;background:var(--red);transform:scaleX(0);transform-origin:left}
+.cue{position:absolute;z-index:3;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font-size:12px;color:var(--soft);transition:opacity .4s;pointer-events:none}
+.cue.off{opacity:0}
+.cue i{width:1px;height:38px;background:linear-gradient(#fff,transparent);transform-origin:top;animation:cue 1.8s var(--ease) infinite}
+@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+@media (max-aspect-ratio:11/10){
+  .stage::before{background:linear-gradient(180deg,rgba(6,6,6,.88),rgba(6,6,6,0) 30%,rgba(6,6,6,0) 60%,rgba(6,6,6,.92))}
+  .ch{left:20px;right:20px;width:auto;top:calc(82px + env(safe-area-inset-top));transform:none;text-align:center}
+  .ch.c0,.ch.c7{bottom:calc(66px + env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:space-between}
+  .ch .k{justify-content:center;margin-bottom:14px}
+  .ch .s{margin:0 auto;font-size:15px}
+  .ch .ctas{justify-content:center;margin-top:18px}
+  .ch .t{font-size:clamp(30px,8.4vw,50px)}
+  .ch .t.big{font-size:clamp(40px,11vw,66px)}
+  .h1{font-size:min(14vw,10vh)}
+  .ch .ctas{gap:10px}
+  .ch .ctas .btn{--h:48px;padding:0 18px;font-size:14px}
+  .hero-track{height:calc(100vh + 340vh);height:calc(100svh + 340svh)}
+  .lb{font-size:11px;padding:6px 10px}
+  .hud{gap:6px;bottom:calc(18px + env(safe-area-inset-bottom))}
+  .hud div{font-size:10px;text-align:center;line-height:1.25}
+  .ch .s{font-size:14px;max-width:340px}
+  .cue{bottom:calc(12px + env(safe-area-inset-bottom))}
+  .cue i{height:22px}
+  .no3d .fb{right:50%;top:50%;height:40vh;transform:translate(50%,-46%) rotate(3deg)}
+}
+@media (max-width:400px){.hud div{font-size:9px}}
+@media (max-height:520px) and (min-aspect-ratio:11/10){.h1{font-size:clamp(40px,6vw,64px)}.ch .t{font-size:clamp(26px,3.6vw,40px)}.ch .s{display:none}.ch .ctas{margin-top:18px}.hud{display:none}}
+</style>
+<section class="hero" id="top" aria-label="A cracked phone getting repaired, shown in 3D">
+  <div class="hero-track" id="heroTrack">
+    <div class="stage" id="stage">
+      <canvas id="gl" aria-hidden="true"></canvas>
+      <img class="fb" src="img/screen.jpg" alt="Cracked iPhone screen held next to the repaired phone" loading="lazy">
+      <div class="ch c0 on">
+        <div class="top">
+          <p class="k">Houston, TX · Shop and mobile repair</p>
+          <h1 class="h1"><span class="ln"><span>Screen</span></span><span class="ln"><span><em>broken?</em></span></span></h1>
+        </div>
+        <div class="bot">
+          <p class="s">Walk into our shop on Irvington Blvd, or we'll pull up to you anywhere in Houston. Most repairs take about 15 minutes.</p>
+          <div class="ctas"><a class="btn red" data-mag href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener">Book a mobile repair</a><button class="btn ghost play" id="play" type="button">▶&nbsp; Watch it get fixed</button></div>
+        </div>
+      </div>
+      <div class="ch c1"><p class="k">Diagnose</p><p class="t">First, we find the problem.</p></div>
+      <div class="ch c2"><p class="k">Open up</p><p class="t">Two screws out. Then we open it up.</p></div>
+      <div class="ch c3"><p class="k">Unplug</p><p class="t">Battery off first. Then the screen.</p></div>
+      <div class="ch c4"><p class="k">New screen</p><p class="t">We replace the whole screen.</p><p class="s">Glass, display and touch are one part, and all of it gets swapped. Not just the glass on top.</p></div>
+      <div class="ch c5"><p class="k">Reassemble</p><p class="t">Reconnected and sealed up.</p></div>
+      <div class="ch c6"><p class="k">Test</p><p class="t">Powered on and tested.</p></div>
+      <div class="ch c7">
+        <div class="top"><p class="k">Done</p><p class="t big">Fixed in about 15&nbsp;minutes.</p></div>
+        <div class="bot">
+          <p class="s">At our shop or at your door. Book online in a minute.</p>
+          <div class="ctas"><a class="btn red" data-mag href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener">Book a mobile repair</a><a class="btn ghost" href="#repairs">See all repairs</a></div>
+        </div>
+      </div>
+      <span class="lb" data-l="battery">Battery</span><span class="lb" data-l="faceid">Face ID + front camera</span><span class="lb" data-l="taptic">Taptic Engine</span><span class="lb" data-l="conn">Screen connectors</span><span class="lb" data-l="bconn">Battery connector</span><span class="lb" data-l="old">Old cracked screen</span><span class="lb" data-l="new">New screen assembly</span>
+      <div class="hud" id="hud" aria-hidden="true">
+        <div><i><b></b></i>Diagnose</div><div><i><b></b></i>Open up</div><div><i><b></b></i>Unplug</div><div><i><b></b></i>New screen</div><div><i><b></b></i>Reassemble</div><div><i><b></b></i>Test</div>
+      </div>
+      <div class="cue" id="cue" aria-hidden="true"><span>Scroll to fix it</span><i></i></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.stats{padding:clamp(80px,10vw,150px) 0 clamp(30px,4vw,60px)}
+.stats-in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.stats-in>div{border-top:1px solid var(--line);padding-top:24px}
+.stats b{display:block;font:900 clamp(60px,7.4vw,124px)/.86 var(--d);font-stretch:125%;letter-spacing:-.05em;white-space:nowrap}
+.stats b em{font-style:normal;color:var(--red)}
+.stats p{margin-top:14px;color:var(--mute);max-width:230px}
+@media (max-width:820px){.stats-in{grid-template-columns:1fr 1fr;gap:40px 18px}}
+.bands{position:relative;height:clamp(170px,18vw,270px);overflow:hidden;margin-block:clamp(20px,4vw,60px)}
+.band{position:absolute;left:-8%;right:-8%;top:50%;padding:20px 0;overflow:hidden}
+.band.b1{z-index:1;background:var(--red);color:#fff;transform:translateY(-50%) rotate(-4deg);box-shadow:0 20px 40px -10px rgba(0,0,0,.6)}
+.band.b2{background:#f6f5f3;color:#060606;transform:translateY(-50%) rotate(3.2deg)}
+.trk{display:flex;width:max-content;animation:mq 40s linear infinite}
+.b2 .trk{animation-direction:reverse;animation-duration:52s}
+.trk span{display:flex;align-items:center;gap:40px;padding-right:40px;font:900 clamp(22px,2.6vw,40px)/1 var(--d);font-stretch:125%;letter-spacing:-.02em;text-transform:uppercase;white-space:nowrap}
+.trk span::after{content:"";width:13px;height:13px;background:currentColor;transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<section class="stats" aria-label="Houston Phone Plug in numbers">
+  <div class="w stats-in">
+    <div data-r><b><span data-count="8">8</span><em>+</em></b><p>years fixing phones across Houston</p></div>
+    <div data-r style="transition-delay:.08s"><b><em>~</em><span data-count="15">15</span></b><p>minutes for most repairs</p></div>
+    <div data-r style="transition-delay:.16s"><b><span data-count="7">7</span></b><p>days a week, walk-ins welcome</p></div>
+    <div data-r style="transition-delay:.24s"><b><span data-count="2">2</span></b><p>ways to get fixed: our shop, or your door</p></div>
+  </div>
+</section>
+<div class="bands" aria-hidden="true">
+  <div class="band b1"><div class="trk"><span>Screens</span><span>Batteries</span><span>Back glass</span><span>Cameras</span><span>Charging ports</span><span>Water damage</span><span>iPads</span><span>MacBooks</span><span>Samsung</span><span>Consoles</span><span>Screens</span><span>Batteries</span><span>Back glass</span><span>Cameras</span><span>Charging ports</span><span>Water damage</span><span>iPads</span><span>MacBooks</span><span>Samsung</span><span>Consoles</span></div></div>
+  <div class="band b2"><div class="trk"><span>Walk-ins welcome</span><span>We come to you</span><span>Open 7 days</span><span>About 15 minutes</span><span>Walk-ins welcome</span><span>We come to you</span><span>Open 7 days</span><span>About 15 minutes</span><span>Walk-ins welcome</span><span>We come to you</span><span>Open 7 days</span><span>About 15 minutes</span><span>Walk-ins welcome</span><span>We come to you</span><span>Open 7 days</span><span>About 15 minutes</span></div></div>
+</div>
+
+<style>
+.sec{padding:clamp(90px,11vw,170px) 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap;margin-bottom:clamp(32px,4vw,56px)}
+.hp{max-width:400px;color:var(--soft);font-size:17px}
+.head-r{display:grid;gap:22px;justify-items:end;max-width:420px}
+.head-r p{color:var(--soft);text-align:right}
+.arrows{display:flex;gap:10px}
+.arr{width:54px;height:54px;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:none;color:#fff;font:400 22px/1 var(--b);cursor:pointer;transition:background-color .3s,color .3s,opacity .3s,border-color .3s}
+.arr:hover{background:#fff;color:#060606;border-color:#fff}
+.arr:disabled{opacity:.28;pointer-events:none}
+.shelf{--pad:max(var(--gut),calc((100vw - 1320px)/2));position:relative;display:flex;gap:20px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;padding:14px var(--pad) 36px;scroll-padding-inline:var(--pad)}
+.shelf::-webkit-scrollbar{display:none}
+.shelf.dragging{scroll-snap-type:none}
+.shelf.dragging .card{pointer-events:none}
+.card{position:relative;flex:0 0 clamp(270px,27vw,380px);height:clamp(440px,40vw,570px);scroll-snap-align:start;display:flex;flex-direction:column;justify-content:flex-end;border-radius:30px;overflow:hidden;isolation:isolate;background:var(--card);text-decoration:none;user-select:none;-webkit-user-select:none;transform:perspective(1000px) rotateY(var(--tx,0deg)) rotateX(var(--ty,0deg));transition:transform .7s var(--ease)}
+.card.tilting{transition:transform .15s linear}
+.card>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.4s var(--ease);-webkit-user-drag:none}
+.card::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,6,6,0) 36%,rgba(6,6,6,.55) 60%,rgba(6,6,6,.95))}
+.card:hover>img{transform:scale(1.07)}
+.card .bd{padding:28px}
+.card h3{font-size:clamp(26px,2.2vw,34px);font-stretch:112%}
+.card p{margin-top:10px;font-size:15px;color:var(--soft)}
+.go{display:inline-flex;align-items:center;gap:12px;margin-top:20px;font-weight:700;font-size:14px}
+.go i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--red);font-style:normal;transition:transform .5s var(--ease)}
+.card:hover .go i{transform:rotate(-45deg)}
+.glare{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--gx,50%) var(--gy,30%),rgba(255,255,255,.3),transparent 50%);opacity:0;transition:opacity .4s;mix-blend-mode:soft-light}
+[data-tilt]:hover .glare{opacity:1}
+.card.more{justify-content:center;background:radial-gradient(circle at 85% 10%,#ff5a5f,transparent 55%),linear-gradient(155deg,var(--red),#5c0409)}
+.card.more::before{display:none}
+.card.more h3{font-size:clamp(32px,3vw,46px)}
+.card.more p{color:#fff;opacity:.92;font-size:17px}
+.card.more .btn{margin-top:26px}
+@media (max-width:700px){.head-r{justify-items:start}.head-r p{text-align:left}}
+</style>
+<section class="sec" id="repairs">
+  <div class="w head">
+    <h2 data-split>Most popular repairs</h2>
+    <div class="head-r" data-r><p>iPhone, Samsung, iPad, MacBook and game consoles. Swipe through and tap one to book it.</p><div class="arrows"><button class="arr" id="prev" type="button" aria-label="Previous repairs">←</button><button class="arr" id="next" type="button" aria-label="Next repairs">→</button></div></div>
+  </div>
+  <div class="shelf" id="shelf" data-r data-lenis-prevent data-cursor="Drag" tabindex="0" role="region" aria-label="Repairs">
+    <a class="card" data-tilt href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener"><img src="img/screen.jpg" alt="Cracked iPhone screen held next to the repaired phone" loading="lazy" draggable="false"><div class="bd"><h3>Screen repair</h3><p>Cracked glass, lines, black spots or touch that stopped working.</p><span class="go"><i>→</i>Book this repair</span></div><span class="glare"></span></a>
+    <a class="card" data-tilt href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener"><img src="img/back-glass.jpg" alt="Shattered iPhone back glass next to a new one" loading="lazy" draggable="false"><div class="bd"><h3>Back glass</h3><p>Shattered back panel or sharp edges, replaced clean.</p><span class="go"><i>→</i>Book this repair</span></div><span class="glare"></span></a>
+    <a class="card" data-tilt href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener"><img src="img/battery.jpg" alt="iPhone battery on the counter at the shop" loading="lazy" draggable="false"><div class="bd"><h3>Battery</h3><p>Dies by lunch, shuts off early or shows Service in Settings.</p><span class="go"><i>→</i>Book this repair</span></div><span class="glare"></span></a>
+    <a class="card" data-tilt href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener"><img src="img/camera-lens.jpg" alt="iPhone with a cracked rear camera lens" loading="lazy" draggable="false"><div class="bd"><h3>Camera lens</h3><p>Cracked lens or blurry photos.</p><span class="go"><i>→</i>Book this repair</span></div><span class="glare"></span></a>
+    <a class="card" data-tilt href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener"><img src="img/water-damage.jpg" alt="Opened iPad covered in water droplets" loading="lazy" draggable="false"><div class="bd"><h3>Water damage</h3><p>Dropped it in water? Don't charge it. Bring it in fast for a diagnostic.</p><span class="go"><i>→</i>Book this repair</span></div><span class="glare"></span></a>
+    <a class="card" data-tilt href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener"><img src="img/ipad.jpg" alt="Cracked iPad screen next to the repaired iPad" loading="lazy" draggable="false"><div class="bd"><h3>iPad screen</h3><p>Cracked or unresponsive iPad display.</p><span class="go"><i>→</i>Book this repair</span></div><span class="glare"></span></a>
+    <a class="card" data-tilt href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener"><img src="img/macbook.jpg" alt="Cracked MacBook display next to a repaired MacBook Pro" loading="lazy" draggable="false"><div class="bd"><h3>MacBook screen</h3><p>Shattered or dead MacBook display.</p><span class="go"><i>→</i>Book this repair</span></div><span class="glare"></span></a>
+    <a class="card" data-tilt href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener"><img src="img/samsung.jpg" alt="Cracked Samsung Galaxy next to the repaired one" loading="lazy" draggable="false"><div class="bd"><h3>Samsung repair</h3><p>Galaxy screens and more. Tell us your model.</p><span class="go"><i>→</i>Book this repair</span></div><span class="glare"></span></a>
+    <a class="card" data-tilt href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener"><img src="img/console.jpg" alt="PlayStation and Xbox consoles being repaired" loading="lazy" draggable="false"><div class="bd"><h3>Console repair</h3><p>PlayStation and Xbox repairs.</p><span class="go"><i>→</i>Book this repair</span></div><span class="glare"></span></a>
+    <div class="card more" data-tilt><div class="bd"><h3>And a whole lot more.</h3><p>If it's broken, bring it to the Plug, or we'll come to you.</p><a class="btn white" href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener">Book a mobile repair</a></div><span class="glare"></span></div>
+  </div>
+</section>
+
+<style>
+.ways-in{display:flex;gap:14px;padding:0 max(14px,1.6vw);height:min(90vh,880px);min-height:620px}
+.way{position:relative;flex:1 1 0;display:flex;align-items:flex-end;border-radius:32px;overflow:hidden;isolation:isolate;transition:flex-grow 1.1s var(--ease)}
+.way>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(1.1);transition:transform 1.6s var(--ease)}
+.way.m>img{object-position:center 60%}
+.way::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,6,6,.25),rgba(6,6,6,.15) 35%,rgba(6,6,6,.94))}
+.way.m::before{background:linear-gradient(180deg,rgba(6,6,6,.2),rgba(30,2,4,.2) 35%,rgba(110,5,11,.96))}
+@media (hover:hover){.way:hover,.way:focus-within{flex-grow:1.55}.way:hover>img{transform:scale(1.02)}}
+.way-c{width:100%;max-width:640px;padding:clamp(26px,3.4vw,52px)}
+.way h3{margin-top:14px;font-size:clamp(38px,4.4vw,76px);line-height:.88}
+.way ul{list-style:none;margin:24px 0 28px;padding:0;display:grid;gap:10px;color:#ece9e5}
+.way li{display:flex;gap:12px}
+.way li::before{content:"";flex:none;width:7px;height:7px;margin-top:9px;background:var(--red);transform:rotate(45deg)}
+.way.m li::before,.way.m .k::before{background:#fff}
+.way.m .k{color:#fff}
+.pay{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 26px}
+.pay span{padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.45);font-size:13px;font-weight:600}
+@media (max-width:860px){.ways-in{flex-direction:column;height:auto;min-height:0}.way{flex:none;min-height:620px}}
+</style>
+<section class="sec" id="ways" style="padding-top:0">
+  <div class="w head"><h2 data-split>Two ways to get fixed</h2><p class="hp" data-r>Same fast repair either way. Pick what fits your day.</p></div>
+  <div class="ways-in" data-r>
+    <article class="way">
+      <img src="img/macbook.jpg" alt="Inside the Houston Phone Plug shop, with the neon sign behind a repaired MacBook Pro" loading="lazy">
+      <div class="way-c">
+        <p class="k">At the shop</p>
+        <h3>Walk in.<br>Walk out fixed.</h3>
+        <ul><li>4819 Irvington Blvd, Houston, TX 77009</li><li>Walk-ins welcome, no appointment needed</li><li>Phones, cases, screen protectors and accessories in stock</li></ul>
+        <a class="btn white" href="https://www.google.com/maps/search/?api=1&amp;query=4819+Irvington+Blvd+Houston+TX+77009" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </article>
+    <article class="way m">
+      <img src="img/van.jpg" alt="The Houston Phone Plug van, wrapped with the logo and 10 to 15 minute iPhone repairs" loading="lazy">
+      <div class="way-c">
+        <p class="k">At your door</p>
+        <h3>Can't come to us?<br>We'll come to you.</h3>
+        <ul><li>At home, at work or wherever you are in the Houston area</li><li>Fixed on the spot, usually in about 15 minutes</li><li>Tested in front of you before we leave</li></ul>
+                <a class="btn red" href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener">Book a mobile repair</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+.how-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,110px);align-items:start}
+.how-media{position:sticky;top:12vh;height:76vh}
+.how-fig{position:relative;height:100%;margin:0;border-radius:32px;overflow:hidden;border:1px solid var(--line)}
+.how-fig img{width:100%;height:100%;object-fit:cover}
+.how-fig figcaption{position:absolute;left:18px;bottom:18px;display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:rgba(6,6,6,.75);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-size:14px;font-weight:600}
+.how-fig figcaption::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red)}
+.lead{margin-top:22px;max-width:440px;font-size:18px;color:var(--soft)}
+.steps{position:relative;margin-top:clamp(20px,4vw,40px);padding-left:44px}
+.rail{position:absolute;left:13px;top:0;bottom:0;width:2px;background:var(--line)}
+.rail i{display:block;height:100%;background:var(--red);transform:scaleY(0);transform-origin:top}
+.step{position:relative;min-height:46vh;display:flex;flex-direction:column;justify-content:center;opacity:.62;transition:opacity .6s}
+.step.act{opacity:1}
+.step h3{transition:color .5s}.step.act h3{color:#fff}
+.step::before{content:"";position:absolute;left:-38px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:#060606;border:2px solid rgba(255,255,255,.3);transition:background-color .4s,border-color .4s}
+.step.act::before{background:var(--red);border-color:var(--red)}
+.ic{width:58px;height:58px;display:grid;place-items:center;margin-bottom:22px;border-radius:18px;background:#151516;border:1px solid var(--line);color:var(--red2)}
+.step h3{font-size:clamp(30px,3.4vw,56px)}
+.step p{margin-top:14px;max-width:430px;font-size:17px;color:var(--soft)}
+@media (max-width:860px){.how-in{grid-template-columns:1fr}.how-media{position:relative;top:0;height:62vh}.step{min-height:0;padding:34px 0;opacity:1}}
+@media (prefers-reduced-motion:reduce){.rail i{transform:none}.step{opacity:1}}
+</style>
+<section class="sec" id="how" style="padding-top:clamp(60px,8vw,120px)">
+  <div class="w how-in">
+    <div class="how-media" data-r><figure class="how-fig"><img src="img/driveway-fix.jpg" alt="A repaired iPhone held next to its old shattered screen, outside a customer's home" loading="lazy" style="object-position:50% 62%"><figcaption>New screen in, old one out, right in your driveway</figcaption></figure></div>
+    <div>
+      <h2 data-split>How a mobile repair works</h2>
+      <p class="lead" data-r>No ride, no waiting room, no wasted day. Here's what happens after you book.</p>
+      <div class="steps" id="steps">
+        <div class="rail"><i id="rail"></i></div>
+        <div class="step"><div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg></div><h3>Book online</h3><p>Pick your repair and a time that works for you. It takes about a minute.</p></div>
+        <div class="step"><div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h12v9H2z"/><path d="M14 10h4l4 3.5V16h-8z"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg></div><h3>We pull up</h3><p>A tech drives out to you, at home, at work or wherever you are, with your part and all the tools in the van.</p></div>
+        <div class="step"><div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="m9.4 12.2 1.9 1.9 3.4-3.8"/></svg></div><h3>Fixed on the spot</h3><p>Most repairs take about 15 minutes, and we test everything before we leave.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.timed-in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,110px);align-items:center}
+.tv{position:relative;justify-self:center;width:min(100%,400px);aspect-ratio:9/16;border-radius:38px;padding:10px;background:linear-gradient(160deg,#2a2a2d,#0c0c0d 40%,#1a1a1c);border:1px solid rgba(255,255,255,.1);box-shadow:0 60px 120px -40px rgba(227,22,31,.45),0 30px 60px -30px rgba(0,0,0,.9)}
+.tv::before{content:"";position:absolute;inset:-40px;z-index:-1;border-radius:60px;background:radial-gradient(closest-side,rgba(227,22,31,.32),transparent);filter:blur(30px)}
+.tv video{display:block;width:100%;height:100%;object-fit:cover;border-radius:29px;background:#0c0c0d}
+.tv .tag{position:absolute;top:24px;left:24px;display:flex;align-items:center;gap:8px;padding:8px 13px;border-radius:999px;background:rgba(6,6,6,.7);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font:700 12px/1 var(--b);letter-spacing:.06em;text-transform:uppercase}
+.tv .tag i{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(227,22,31,.7);animation:rec 1.6s infinite}
+@keyframes rec{70%{box-shadow:0 0 0 9px rgba(227,22,31,0)}100%{box-shadow:0 0 0 0 rgba(227,22,31,0)}}
+.clock{display:flex;align-items:baseline;gap:.06em;margin:26px 0 6px;font:900 clamp(84px,12vw,190px)/.85 var(--d);font-stretch:118%;letter-spacing:-.04em;font-variant-numeric:tabular-nums;background:linear-gradient(180deg,#fff 30%,#ff8a8a 75%,var(--red));-webkit-background-clip:text;background-clip:text;color:transparent}
+.clock small{font-size:.28em;letter-spacing:0;color:var(--mute);-webkit-text-fill-color:var(--mute);margin-left:.25em}
+.timed .s{max-width:460px;font-size:18px;color:var(--soft)}
+.tfacts{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 32px}
+.tfacts span{padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:#111112;font:600 14px var(--b);color:var(--soft)}
+@media (max-width:860px){.timed-in{grid-template-columns:1fr}.tv{width:min(78vw,360px)}.timed .txt{text-align:center}.clock{justify-content:center}.timed .s{margin:0 auto}.tfacts{justify-content:center}}
+@media (prefers-reduced-motion:reduce){.tv .tag i{animation:none}}
+</style>
+<section class="sec timed" id="timed" aria-label="A timed screen replacement" style="padding-top:clamp(40px,6vw,90px)">
+  <div class="w timed-in">
+    <div class="tv" data-r><video id="tvid" src="vid/timed-repair.mp4" poster="vid/timed-repair.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Sped-up video of a screen replacement in our van, with a stopwatch running"></video><span class="tag"><i></i>Real repair &middot; sped up</span></div>
+    <div class="txt">
+      <p class="k" data-r>On the clock</p>
+      <h2 data-split>Screen replaced, start to finish.</h2>
+      <div class="clock" id="clock" aria-label="2 minutes 53 seconds"><span id="clockN">2:53</span><small>min</small></div>
+      <p class="s" data-r>We put a stopwatch on the mat and swapped an iPhone screen inside our van. Timer stopped at 2 minutes 53 seconds, tested and ready to go.</p>
+      <div class="tfacts" data-r><span>Whole screen replaced</span><span>Done in the van</span><span>Tested before handoff</span></div>
+      <div data-r><a class="btn red" data-mag href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener">Book a mobile repair</a></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.promo-in{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,6vw,110px);align-items:center}
+.fly{position:relative;width:100%;max-width:540px;justify-self:center;perspective:1300px}
+.fly::before{content:"";position:absolute;inset:12% 8%;z-index:-1;background:var(--red);filter:blur(90px);opacity:.5}
+.fly-f{transform-style:preserve-3d;animation:float 7s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotateY(-11deg) rotateX(5deg)}50%{transform:translateY(-16px) rotateY(-4deg) rotateX(2deg)}}
+.flyer{position:relative;margin:0;border-radius:26px;overflow:hidden;border:1px solid rgba(255,255,255,.16);box-shadow:0 60px 100px -40px rgba(0,0,0,.95);transform:perspective(1000px) rotateY(var(--tx,0deg)) rotateX(var(--ty,0deg));transition:transform .7s var(--ease)}
+.flyer.tilting{transition:transform .15s linear}
+.price{display:flex;align-items:flex-end;gap:18px;margin:16px 0 30px}
+.price small{max-width:90px;margin-bottom:.9em;font:700 15px/1.25 var(--b);color:var(--soft)}
+.price span{font:900 clamp(110px,15vw,240px)/.78 var(--d);font-stretch:125%;letter-spacing:-.06em;color:var(--red)}
+.promo-t h2{font-size:clamp(36px,4.6vw,80px)}
+.promo-t .s{margin-top:22px;max-width:460px;font-size:18px;color:var(--soft)}
+.promo-t .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+@media (max-width:860px){.promo-in{grid-template-columns:1fr}.fly{max-width:420px}}
+</style>
+<section class="sec" aria-label="Mobile repair offer" style="padding-top:0">
+  <div class="w promo-in">
+    <div class="fly" data-r><div class="fly-f"><figure class="flyer" data-tilt><img src="img/mobile-flyer.jpg" alt="Houston Phone Plug flyer: Can't come to us? We'll come to you. Mobile phone repair as low as $70." loading="lazy"><span class="glare"></span></figure></div></div>
+    <div class="promo-t">
+      <p class="k" data-r>Mobile phone repair</p>
+      <p class="price" data-r><small>As low as</small><span data-count="70" data-pre="$">$70</span></p>
+      <h2 data-split>Fast. Convenient. We come to you.</h2>
+      <p class="s" data-r>Book in one minute and we'll pull up anywhere in the Houston area.</p>
+      <div class="ctas" data-r><a class="btn red" data-mag href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener">Book a mobile repair</a><a class="btn ghost" href="https://www.instagram.com/houstonphoneplug_official" target="_blank" rel="noopener">Follow @houstonphoneplug_official</a></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.mq{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x pan-y;cursor:grab;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.mq::-webkit-scrollbar{display:none}
+.mq.dragging{cursor:grabbing}.mq.dragging .rv{pointer-events:none}
+.mq-t{display:flex;width:max-content;padding:8px 0}
+.rv{flex:0 0 clamp(290px,31vw,440px);margin:0 18px 0 0;padding:32px;display:flex;flex-direction:column;gap:20px;border-radius:28px;background:var(--card);border:1px solid var(--line)}
+.rv .st{color:var(--red2);letter-spacing:4px;font-size:18px}
+.rv blockquote{margin:0;font:800 clamp(20px,1.8vw,27px)/1.22 var(--d);font-stretch:104%;letter-spacing:-.015em}
+.rv figcaption{margin-top:auto;display:flex;align-items:center;gap:12px;color:var(--mute);font-size:14px}
+.rv figcaption img{width:48px;height:48px;flex:none;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,.14)}
+.rv figcaption{color:var(--soft)}
+</style>
+<section class="sec" id="reviews" style="padding-top:0">
+  <div class="w head"><h2 data-split>What Houston says</h2><p class="hp" data-r>From customers who got fixed at the shop and at their door.</p></div>
+  <div class="mq" data-r data-lenis-prevent tabindex="0" aria-label="Customer reviews, scroll sideways"><div class="mq-t">
+    <figure class="rv"><div class="st" aria-label="5 stars">★★★★★</div><blockquote>The experts at Houston Phone Plug are literally THE BEST. I found my permanent place for repairs.</blockquote><figcaption><img src="img/rev-shay.jpg" alt="" width="48" height="48" loading="lazy">Shay, Houston TX</figcaption></figure>
+    <figure class="rv"><div class="st" aria-label="5 stars">★★★★★</div><blockquote>Always on time and very quick with repairs. They've been fixing my phones for years now!</blockquote><figcaption><img src="img/rev-alexa.jpg" alt="" width="48" height="48" loading="lazy">Alexa, Houston TX</figcaption></figure>
+    <figure class="rv"><div class="st" aria-label="5 stars">★★★★★</div><blockquote>They fixed my iPhone outside of my house in under 15 minutes. Just WOW!</blockquote><figcaption><img src="img/rev-quin.jpg" alt="" width="48" height="48" loading="lazy">Quin, Houston TX</figcaption></figure>
+    <figure class="rv"><div class="st" aria-label="5 stars">★★★★★</div><blockquote>I cannot believe how fast they repaired my iPhone screen and battery!</blockquote><figcaption><img src="img/rev-jhon.jpg" alt="" width="48" height="48" loading="lazy">Jhon, Houston TX</figcaption></figure>
+    <figure class="rv" aria-hidden="true"><div class="st">★★★★★</div><blockquote>The experts at Houston Phone Plug are literally THE BEST. I found my permanent place for repairs.</blockquote><figcaption><img src="img/rev-shay.jpg" alt="" width="48" height="48" loading="lazy">Shay, Houston TX</figcaption></figure>
+    <figure class="rv" aria-hidden="true"><div class="st">★★★★★</div><blockquote>Always on time and very quick with repairs. They've been fixing my phones for years now!</blockquote><figcaption><img src="img/rev-alexa.jpg" alt="" width="48" height="48" loading="lazy">Alexa, Houston TX</figcaption></figure>
+    <figure class="rv" aria-hidden="true"><div class="st">★★★★★</div><blockquote>They fixed my iPhone outside of my house in under 15 minutes. Just WOW!</blockquote><figcaption><img src="img/rev-quin.jpg" alt="" width="48" height="48" loading="lazy">Quin, Houston TX</figcaption></figure>
+    <figure class="rv" aria-hidden="true"><div class="st">★★★★★</div><blockquote>I cannot believe how fast they repaired my iPhone screen and battery!</blockquote><figcaption><img src="img/rev-jhon.jpg" alt="" width="48" height="48" loading="lazy">Jhon, Houston TX</figcaption></figure>
+  </div></div>
+</section>
+
+<style>
+.area-in{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(20px,4vw,70px);align-items:center}
+.area-t .s{margin-top:22px;max-width:440px;font-size:18px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chip{height:46px;padding:0 20px;border-radius:999px;border:1px solid rgba(255,255,255,.24);background:none;color:#fff;font:600 15px var(--b);cursor:pointer;transition:background-color .3s,border-color .3s}
+.chip:hover{border-color:#fff}
+.chip[aria-pressed="true"]{background:var(--red);border-color:var(--red)}
+.chips small{align-self:center;padding-left:6px;font-size:14px;color:var(--mute)}
+.mapw{position:relative;height:clamp(420px,46vw,660px);display:grid;place-items:center;perspective:1500px;overflow-x:clip}
+.map{--rx:40deg;--rz:-9deg;position:relative;width:min(600px,86%);aspect-ratio:10/9;border-radius:26px;background:radial-gradient(circle at 55% 56%,rgba(227,22,31,.2),transparent 50%),#0b0b0c;border:1px solid rgba(255,255,255,.09);box-shadow:0 80px 80px -50px rgba(0,0,0,.9);transform-style:preserve-3d;transform:rotateX(var(--rx)) rotateZ(var(--rz));transition:transform 1s var(--ease)}
+.map svg{position:absolute;inset:0;width:100%;height:100%;border-radius:26px}
+.rt{stroke:rgba(255,255,255,.16);stroke-dasharray:3 12;transition:stroke .4s}
+.vd{opacity:0;transition:opacity .4s}
+.map[data-on="katy"] #r-katy,.map[data-on="cypress"] #r-cypress,.map[data-on="woodlands"] #r-woodlands,.map[data-on="pearland"] #r-pearland,.map[data-on="baytown"] #r-baytown{stroke:var(--red);stroke-dasharray:16 10;animation:dash 1.2s linear infinite}
+.map[data-on="katy"] .vd.katy,.map[data-on="cypress"] .vd.cypress,.map[data-on="woodlands"] .vd.woodlands,.map[data-on="pearland"] .vd.pearland,.map[data-on="baytown"] .vd.baytown{opacity:1}
+@keyframes dash{to{stroke-dashoffset:-26}}
+.pin{position:absolute;width:0;height:0;transform-origin:0 0;transform:rotateZ(calc(var(--rz) * -1)) rotateX(calc(var(--rx) * -1));transition:transform 1s var(--ease)}
+.pin i{position:absolute;left:-1px;bottom:0;width:2px;height:44px;background:linear-gradient(#fff,rgba(255,255,255,0))}
+.pin span{position:absolute;left:0;bottom:44px;translate:-50% 0;padding:7px 13px;border-radius:999px;white-space:nowrap;font:600 13px/1 var(--b);background:rgba(14,14,15,.92);border:1px solid rgba(255,255,255,.18);transition:background-color .35s,color .35s,border-color .35s,translate .5s var(--ease)}
+.pin.shop i{height:66px}.pin.shop span{bottom:66px;background:var(--red);border-color:var(--red)}
+.map[data-on="humble"] .pin.humble span,.map[data-on="missouri"] .pin.missouri span,.map[data-on="pasadena"] .pin.pasadena span,.map[data-on="katy"] .pin.katy span,.map[data-on="cypress"] .pin.cypress span,.map[data-on="woodlands"] .pin.woodlands span,.map[data-on="pearland"] .pin.pearland span,.map[data-on="baytown"] .pin.baytown span{background:#fff;color:#060606;border-color:#fff;translate:-50% -8px}
+.map[data-on="humble"] #r-humble{stroke:var(--red);stroke-dasharray:16 10;animation:dash 1.2s linear infinite}.map[data-on="humble"] .vd.humble{opacity:1}.map[data-on="missouri"] #r-missouri{stroke:var(--red);stroke-dasharray:16 10;animation:dash 1.2s linear infinite}.map[data-on="missouri"] .vd.missouri{opacity:1}.map[data-on="pasadena"] #r-pasadena{stroke:var(--red);stroke-dasharray:16 10;animation:dash 1.2s linear infinite}.map[data-on="pasadena"] .vd.pasadena{opacity:1}
+@media (max-width:900px){.area-in{grid-template-columns:1fr}.mapw{height:clamp(360px,92vw,520px)}.map{width:min(560px,94%)}.pin span{font-size:12px;padding:6px 10px}}
+</style>
+<section class="sec" id="area" style="padding-top:0">
+  <div class="w area-in">
+    <div class="area-t">
+      <p class="k" data-r>Service area</p>
+      <h2 data-split style="margin-top:18px">We cover the whole city.</h2>
+      <p class="s" data-r>Our shop sits just north of downtown, right in the middle of it all. Tap a city to see the route out to you.</p>
+      <div class="chips" data-r role="group" aria-label="Cities we cover">
+        <button class="chip" type="button" data-city="katy" aria-pressed="true">Katy</button><button class="chip" type="button" data-city="cypress" aria-pressed="false">Cypress</button><button class="chip" type="button" data-city="woodlands" aria-pressed="false">The Woodlands</button><button class="chip" type="button" data-city="pearland" aria-pressed="false">Pearland</button><button class="chip" type="button" data-city="humble" aria-pressed="false">Humble</button><button class="chip" type="button" data-city="missouri" aria-pressed="false">Missouri City</button><button class="chip" type="button" data-city="pasadena" aria-pressed="false">Pasadena</button><button class="chip" type="button" data-city="baytown" aria-pressed="false">Baytown</button><small>and many more</small>
+      </div>
+    </div>
+    <div class="mapw" id="mapw" data-r>
+      <div class="map" id="map" data-on="katy">
+        <svg id="mapSvg" viewBox="0 0 1000 900" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true">
+          <defs><pattern id="gr" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="rgba(255,255,255,.045)" stroke-width="1.5"/></pattern></defs>
+          <rect width="1000" height="900" fill="url(#gr)"/>
+          <g fill="rgba(80,160,120,.07)" stroke="rgba(110,190,150,.12)" stroke-width="1.5"><path d="M198 490 C216 483 268 474 290 478 C312 482 326 493 332 512 C338 531 334 573 326 592 C318 611 301 623 282 628 C263 633 231 631 214 622 C197 613 186 592 180 575 C174 558 177 534 180 520 C183 506 180 497 198 490Z"/></g>
+          <g fill="rgba(60,100,170,.2)" stroke="rgba(120,160,225,.35)" stroke-width="1.6"><path d="M718 250 C725 246 741 254 748 262 C755 270 758 286 762 300 C766 314 772 332 770 345 C768 358 758 378 752 380 C746 382 736 370 732 360 C728 350 730 331 726 318 C722 305 709 295 708 284 C707 273 711 254 718 250Z"/><path d="M1010 600 C1002 605 977 616 965 628 C953 640 944 655 938 672 C932 689 929 709 930 730 C931 751 938 778 946 800 C954 822 964 843 975 860 C986 877 1004 893 1010 900 L1010 600Z"/></g>
+          <path d="M150 590 C168 591 222 600 260 598 C298 596 345 584 380 580 C415 576 442 576 470 574 C498 572 520 563 548 566 C576 569 605 585 640 590 C675 595 723 598 760 598 C797 598 830 588 860 590 C890 592 927 608 940 612" fill="none" stroke="rgba(120,160,225,.28)" stroke-width="2" stroke-linecap="round"/>
+          <path d="M170 910 C172 885 181 808 185 760 C189 712 188 667 192 620 C196 573 195 525 208 480 C221 435 241 386 270 350 C299 314 338 282 380 262 C422 242 473 233 520 228 C567 223 613 226 660 232 C707 238 760 259 800 262 C840 265 865 255 900 250 C935 245 992 235 1010 232" fill="none" stroke="rgba(255,255,255,.16)" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round"/>
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <g stroke="rgba(0,0,0,.55)" stroke-width="9"><path d="M-10 553 C17 553 93 552 150 552 C207 552 278 553 330 554 C382 555 424 557 460 559 C496 561 516 565 548 566 C580 567 615 567 654 566 C693 565 738 561 780 562 C822 563 867 569 905 572 C943 575 992 577 1010 578"/><path d="M548 566 C546 556 542 529 538 505 C534 481 531 454 527 420 C523 386 518 342 514 300 C510 258 504 213 500 170 C496 127 491 70 488 40 C485 10 485 -2 484 -10"/><path d="M548 566 C557 575 578 600 600 622 C622 644 653 672 680 700 C707 728 735 755 760 790 C785 825 818 890 830 910"/><path d="M548 566 C552 552 559 508 570 480 C581 452 598 427 612 400 C626 373 637 353 652 320 C667 287 683 243 700 200 C717 157 740 95 752 60 C764 25 771 2 775 -10"/><path d="M548 566 C541 574 523 595 505 612 C487 629 464 647 440 668 C416 689 392 716 360 736 C328 756 290 777 250 790 C210 803 163 809 120 815 C77 821 12 823 -10 825"/><path d="M525 521 C547 521 584 521 603 523 C622 524 631 525 639 532 C647 538 650 549 652 562 C655 576 655 596 654 611 C654 625 653 639 649 648 C645 658 641 664 629 669 C617 674 596 677 577 679 C559 681 537 681 518 681 C500 681 477 684 466 679 C456 674 456 666 454 652 C453 638 454 614 454 597 C455 580 455 561 458 549 C461 537 462 529 473 525 C484 520 503 522 525 521Z"/><path d="M499 367 C527 367 572 368 603 369 C635 370 670 369 688 372 C707 374 708 376 714 384 C720 392 722 402 725 418 C728 434 727 461 732 480 C737 500 749 516 755 535 C760 554 765 576 766 597 C768 617 765 638 764 659 C762 679 762 703 759 720 C755 738 751 752 742 762 C732 771 722 774 701 777 C680 780 645 779 616 779 C588 779 558 777 531 777 C505 777 479 784 460 779 C440 774 430 759 414 748 C398 736 375 728 365 710 C355 692 356 664 354 638 C352 612 354 583 354 556 C354 528 354 498 355 473 C357 448 357 421 362 405 C366 388 369 382 381 376 C393 370 414 370 434 369 C453 367 471 367 499 367Z"/></g>
+            <g stroke="rgba(255,255,255,.16)" stroke-width="1.8"><path d="M462 522 C455 513 440 490 420 470 C400 450 368 421 340 402 C312 383 283 372 250 357 C217 342 183 331 140 315 C97 299 15 271 -10 262"/><path d="M408 369 C403 358 390 332 380 300 C370 268 355 220 345 180 C335 140 326 92 320 60 C314 28 313 2 312 -10"/><path d="M548 566 C549 578 550 611 552 640 C554 669 558 707 560 740 C562 773 564 812 566 840 C568 868 569 898 570 910"/><path d="M654 612 C667 614 702 617 730 622 C758 627 791 632 820 640 C849 648 891 663 905 668"/></g>
+            <g stroke="rgba(255,255,255,.3)" stroke-width="2.4"><path d="M525 521 C547 521 584 521 603 523 C622 524 631 525 639 532 C647 538 650 549 652 562 C655 576 655 596 654 611 C654 625 653 639 649 648 C645 658 641 664 629 669 C617 674 596 677 577 679 C559 681 537 681 518 681 C500 681 477 684 466 679 C456 674 456 666 454 652 C453 638 454 614 454 597 C455 580 455 561 458 549 C461 537 462 529 473 525 C484 520 503 522 525 521Z"/><path d="M499 367 C527 367 572 368 603 369 C635 370 670 369 688 372 C707 374 708 376 714 384 C720 392 722 402 725 418 C728 434 727 461 732 480 C737 500 749 516 755 535 C760 554 765 576 766 597 C768 617 765 638 764 659 C762 679 762 703 759 720 C755 738 751 752 742 762 C732 771 722 774 701 777 C680 780 645 779 616 779 C588 779 558 777 531 777 C505 777 479 784 460 779 C440 774 430 759 414 748 C398 736 375 728 365 710 C355 692 356 664 354 638 C352 612 354 583 354 556 C354 528 354 498 355 473 C357 448 357 421 362 405 C366 388 369 382 381 376 C393 370 414 370 434 369 C453 367 471 367 499 367Z"/></g>
+            <g stroke="rgba(255,255,255,.42)" stroke-width="3"><path d="M-10 553 C17 553 93 552 150 552 C207 552 278 553 330 554 C382 555 424 557 460 559 C496 561 516 565 548 566 C580 567 615 567 654 566 C693 565 738 561 780 562 C822 563 867 569 905 572 C943 575 992 577 1010 578"/><path d="M548 566 C546 556 542 529 538 505 C534 481 531 454 527 420 C523 386 518 342 514 300 C510 258 504 213 500 170 C496 127 491 70 488 40 C485 10 485 -2 484 -10"/><path d="M548 566 C557 575 578 600 600 622 C622 644 653 672 680 700 C707 728 735 755 760 790 C785 825 818 890 830 910"/><path d="M548 566 C552 552 559 508 570 480 C581 452 598 427 612 400 C626 373 637 353 652 320 C667 287 683 243 700 200 C717 157 740 95 752 60 C764 25 771 2 775 -10"/><path d="M548 566 C541 574 523 595 505 612 C487 629 464 647 440 668 C416 689 392 716 360 736 C328 756 290 777 250 790 C210 803 163 809 120 815 C77 821 12 823 -10 825"/></g>
+          </g>
+          <circle cx="548" cy="566" r="13" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="1.5"/>
+          <circle cx="548" cy="566" r="4" fill="rgba(255,255,255,.6)"/>
+          <text x="548" y="600" text-anchor="middle" fill="rgba(255,255,255,.5)" font-family="Inter,Arial,sans-serif" font-weight="700" font-size="13" letter-spacing="3">DOWNTOWN</text>
+          <g fill="rgba(255,255,255,.62)" font-family="Inter,Arial,sans-serif" font-weight="700" font-size="13" letter-spacing=".5"><g transform="translate(410 538)"><rect x="-26" y="-12" width="52" height="24" rx="7" fill="#151518" stroke="rgba(255,255,255,.22)" stroke-width="1.4"/><text y="5" text-anchor="middle">I-10</text></g><g transform="translate(538 250)"><rect x="-26" y="-12" width="52" height="24" rx="7" fill="#151518" stroke="rgba(255,255,255,.22)" stroke-width="1.4"/><text y="5" text-anchor="middle">I-45</text></g><g transform="translate(735 140)"><rect x="-26" y="-12" width="52" height="24" rx="7" fill="#151518" stroke="rgba(255,255,255,.22)" stroke-width="1.4"/><text y="5" text-anchor="middle">I-69</text></g><g transform="translate(300 360)"><rect x="-21" y="-12" width="42" height="24" rx="7" fill="#151518" stroke="rgba(255,255,255,.22)" stroke-width="1.4"/><text y="5" text-anchor="middle">290</text></g><g transform="translate(345 232)"><rect x="-21" y="-12" width="42" height="24" rx="7" fill="#151518" stroke="rgba(255,255,255,.22)" stroke-width="1.4"/><text y="5" text-anchor="middle">249</text></g><g transform="translate(590 850)"><rect x="-21" y="-12" width="42" height="24" rx="7" fill="#151518" stroke="rgba(255,255,255,.22)" stroke-width="1.4"/><text y="5" text-anchor="middle">288</text></g><g transform="translate(810 610)"><rect x="-21" y="-12" width="42" height="24" rx="7" fill="#151518" stroke="rgba(255,255,255,.22)" stroke-width="1.4"/><text y="5" text-anchor="middle">225</text></g><g transform="translate(612 705)"><rect x="-21" y="-12" width="42" height="24" rx="7" fill="#151518" stroke="rgba(255,255,255,.22)" stroke-width="1.4"/><text y="5" text-anchor="middle">610</text></g><g transform="translate(805 430)"><rect x="-26" y="-12" width="52" height="24" rx="7" fill="#151518" stroke="rgba(255,255,255,.22)" stroke-width="1.4"/><text y="5" text-anchor="middle">BW 8</text></g><g transform="translate(192 700)"><rect x="-16" y="-12" width="33" height="24" rx="7" fill="#151518" stroke="rgba(255,255,255,.22)" stroke-width="1.4"/><text y="5" text-anchor="middle">99</text></g><g transform="translate(760 830)"><rect x="-26" y="-12" width="52" height="24" rx="7" fill="#151518" stroke="rgba(255,255,255,.22)" stroke-width="1.4"/><text y="5" text-anchor="middle">I-45</text></g></g>
+          <g fill="rgba(140,175,235,.6)" font-family="Inter,Arial,sans-serif" font-weight="600" font-size="14" font-style="italic"><text x="785" y="322">Lake Houston</text><text x="968" y="878" text-anchor="end">Galveston Bay</text></g>
+          <g fill="none" stroke-width="5" stroke-linecap="round">
+            <path class="rt" id="r-katy" d="M567 528Q326 474 92 552"/><path class="rt" id="r-cypress" d="M567 528Q432 398 250 357"/><path class="rt" id="r-woodlands" d="M567 528Q591 309 497 110"/><path class="rt" id="r-humble" d="M567 528Q639 436 652 320"/><path class="rt" id="r-pearland" d="M567 528Q553 675 618 808"/><path class="rt" id="r-missouri" d="M567 528Q425 606 345 746"/><path class="rt" id="r-pasadena" d="M567 528Q644 637 766 690"/><path class="rt" id="r-baytown" d="M567 528Q730 597 905 572"/>
+          </g>
+          <g fill="#fff"><circle cx="92" cy="552" r="8"/><circle cx="250" cy="357" r="8"/><circle cx="497" cy="110" r="8"/><circle cx="652" cy="320" r="8"/><circle cx="618" cy="808" r="8"/><circle cx="345" cy="746" r="8"/><circle cx="766" cy="690" r="8"/><circle cx="905" cy="572" r="8"/></g>
+          <circle cx="567" cy="528" r="12" fill="none" stroke="#e3161f" stroke-width="3"><animate attributeName="r" values="12;90" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="2.4s" repeatCount="indefinite"/></circle>
+          <circle cx="567" cy="528" r="12" fill="none" stroke="#e3161f" stroke-width="3"><animate attributeName="r" values="12;90" dur="2.4s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle>
+          <circle cx="567" cy="528" r="13" fill="#e3161f"/>
+          <g fill="#fff">
+            <circle class="vd katy" r="9"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#r-katy" xlink:href="#r-katy"/></animateMotion></circle>
+            <circle class="vd cypress" r="9"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#r-cypress" xlink:href="#r-cypress"/></animateMotion></circle>
+            <circle class="vd woodlands" r="9"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#r-woodlands" xlink:href="#r-woodlands"/></animateMotion></circle>
+            <circle class="vd pearland" r="9"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#r-pearland" xlink:href="#r-pearland"/></animateMotion></circle>
+            <circle class="vd baytown" r="9"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#r-baytown" xlink:href="#r-baytown"/></animateMotion></circle>
+            <circle class="vd humble" r="9"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#r-humble" xlink:href="#r-humble"/></animateMotion></circle>
+            <circle class="vd missouri" r="9"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#r-missouri" xlink:href="#r-missouri"/></animateMotion></circle>
+            <circle class="vd pasadena" r="9"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#r-pasadena" xlink:href="#r-pasadena"/></animateMotion></circle>
+          </g>
+        </svg>
+        <div class="pin shop" style="left:56.7%;top:58.7%"><i></i><span>Our shop · Irvington Blvd</span></div>
+        <div class="pin katy" style="left:9.2%;top:61.3%"><i></i><span>Katy</span></div>
+        <div class="pin cypress" style="left:25.0%;top:39.7%"><i></i><span>Cypress</span></div>
+        <div class="pin woodlands" style="left:49.7%;top:12.2%"><i></i><span>The Woodlands</span></div>
+        <div class="pin pearland" style="left:61.8%;top:89.8%"><i></i><span>Pearland</span></div>
+        <div class="pin baytown" style="left:90.5%;top:63.6%"><i></i><span>Baytown</span></div>
+        <div class="pin humble" style="left:65.2%;top:35.6%"><i></i><span>Humble</span></div>
+        <div class="pin missouri" style="left:34.5%;top:82.9%"><i></i><span>Missouri City</span></div>
+        <div class="pin pasadena" style="left:76.6%;top:76.7%"><i></i><span>Pasadena</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.visit-in{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(30px,5vw,80px);align-items:end}
+.addr{margin-top:20px;font-size:clamp(46px,7.2vw,128px);line-height:.86}
+.addr a{text-decoration:none;background:linear-gradient(var(--red),var(--red)) 0 96%/0 .07em no-repeat;transition:background-size .8s var(--ease)}
+.addr a:hover{background-size:100% .07em}
+.addr2{margin-top:18px;font:800 clamp(20px,2.2vw,32px)/1 var(--d);font-stretch:112%;text-transform:uppercase;color:var(--mute)}
+.visit .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.mail{margin-top:20px;color:var(--mute)}
+.hcard{padding:clamp(24px,2.6vw,36px);border-radius:30px;background:var(--card);border:1px solid var(--line)}
+.openb{display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;padding:10px 16px;border-radius:999px;background:#1a1a1b;border:1px solid var(--line);font-size:14px;font-weight:600}
+.hrs{display:grid;grid-template-columns:1fr auto;margin:0}
+.hrs dt,.hrs dd{margin:0;padding:13px 0;border-bottom:1px solid var(--line)}
+.hrs dd{text-align:right;color:var(--soft);font-variant-numeric:tabular-nums}
+.hrs .td{color:#fff;font-weight:700}
+.hrs dt.td::after{content:"Today";margin-left:10px;padding:3px 9px;border-radius:999px;background:var(--red);font-size:11px;font-weight:700;vertical-align:2px}
+@media (max-width:900px){.visit-in{grid-template-columns:1fr;align-items:start}}
+</style>
+<section class="sec visit" id="visit" style="padding-top:0">
+  <div class="w visit-in">
+    <div>
+      <p class="k" data-r>Visit the shop</p>
+      <h2 class="addr" data-r><a href="https://www.google.com/maps/search/?api=1&amp;query=4819+Irvington+Blvd+Houston+TX+77009" target="_blank" rel="noopener">4819 Irvington Blvd</a></h2>
+      <p class="addr2" data-r>Houston, TX 77009</p>
+      <div class="ctas" data-r><a class="btn red" data-mag href="https://www.google.com/maps/search/?api=1&amp;query=4819+Irvington+Blvd+Houston+TX+77009" target="_blank" rel="noopener">Get directions</a><a class="btn ghost" href="tel:+18328197912">Call 832-819-7912</a></div>
+      <p class="mail" data-r>houstonphoneplug@icloud.com</p>
+    </div>
+    <div class="hcard" data-r>
+      <p class="openb" data-status><i></i><b>Open 7 days a week</b></p>
+      <dl class="hrs" id="hrs">
+        <dt data-d="1">Monday</dt><dd data-d="1">10 AM – 8 PM</dd>
+        <dt data-d="2">Tuesday</dt><dd data-d="2">10 AM – 8 PM</dd>
+        <dt data-d="3">Wednesday</dt><dd data-d="3">10 AM – 8 PM</dd>
+        <dt data-d="4">Thursday</dt><dd data-d="4">10 AM – 8 PM</dd>
+        <dt data-d="5">Friday</dt><dd data-d="5">10 AM – 8 PM</dd>
+        <dt data-d="6">Saturday</dt><dd data-d="6">10 AM – 8 PM</dd>
+        <dt data-d="0">Sunday</dt><dd data-d="0">10 AM – 6 PM</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<style>
+.cta{position:relative;isolation:isolate;overflow:hidden;text-align:center;padding:clamp(110px,13vw,200px) 0}
+.cta::before{content:"";position:absolute;left:50%;top:55%;z-index:-1;width:min(1100px,110vw);aspect-ratio:1;translate:-50% -50%;background:radial-gradient(circle,rgba(227,22,31,.42),rgba(227,22,31,0) 62%)}
+.cta h2{max-width:1250px;margin-inline:auto;font-size:clamp(50px,8.8vw,168px);line-height:.86}
+.badge{position:relative;display:inline-grid;place-items:center;width:clamp(150px,14vw,196px);aspect-ratio:1;margin-top:clamp(40px,5vw,70px);border-radius:50%;background:var(--red);color:#fff;text-decoration:none;transition:transform .5s var(--ease),background-color .35s,color .35s}
+.badge:hover{background:#fff;color:#060606}
+.badge svg{position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px);fill:currentColor;animation:spin 18s linear infinite}
+.badge text{font:800 15px var(--d);font-stretch:118%;letter-spacing:.04em}
+.badge>span{font-size:38px;line-height:1;transition:transform .5s var(--ease)}
+.badge:hover>span{transform:rotate(-45deg)}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+<section class="cta" aria-label="Book a mobile repair">
+  <div class="w">
+    <h2 data-split>Cracked phone? Get it fixed today.</h2>
+    <a class="badge" data-mag href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener" aria-label="Book a mobile repair"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true"><defs><path id="ring" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0"/></defs><text><textPath href="#ring" xlink:href="#ring" textLength="486" lengthAdjust="spacing">BOOK A MOBILE REPAIR ✦ WE COME TO YOU ✦</textPath></text></svg><span>→</span></a>
+  </div>
+</section>
+
+</main>
+
+<style>
+.foot{border-top:1px solid var(--line);padding-top:clamp(56px,7vw,90px);color:var(--mute);overflow:hidden}
+.foot-c{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
+.foot-c img{height:70px;width:auto;margin-bottom:16px}
+.foot h4{margin:0 0 14px;color:#fff;font:700 15px var(--b)}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.foot a{text-decoration:none;transition:color .2s}.foot a:hover{color:#fff}
+.giant{position:relative;margin:clamp(50px,7vw,100px) 0 0;padding-bottom:clamp(18px,2.2vw,34px);text-align:center;white-space:nowrap;font:900 11.4vw/.92 var(--d);font-stretch:125%;letter-spacing:-.05em;text-transform:uppercase;color:#141415;user-select:none;cursor:default}
+.g-l{position:relative;display:block;width:max-content;margin:0 auto}
+.g-l::before,.g-l::after{content:attr(data-t);position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .9s cubic-bezier(.22,1,.36,1)}
+.g-l::before{color:#ff1f2b;filter:blur(clamp(10px,1.6vw,26px));transform:scale(1.02)}
+.g-l::after{background:linear-gradient(100deg,#9e0c14 0%,#e3161f 30%,#ff3b3f 44%,#ff9b7a 50%,#ff3b3f 56%,#e3161f 70%,#9e0c14 100%);background-size:260% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gsh 7s linear infinite;animation-play-state:paused}
+.g-l+.g-l::before,.g-l+.g-l::after{transition-delay:.14s}
+.giant:hover .g-l::after,.giant.lit .g-l::after{opacity:1;animation-play-state:running}
+.giant:hover .g-l::before,.giant.lit .g-l::before{opacity:.42}
+@keyframes gsh{to{background-position:-160% 0}}
+@media (prefers-reduced-motion:reduce){.g-l::after{animation:none;background-position:50% 0}}
+.base{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:22px 0 calc(26px + env(safe-area-inset-bottom));border-top:1px solid var(--line);font-size:14px}
+@media (max-width:860px){.foot-c{grid-template-columns:1fr 1fr}.foot{padding-bottom:84px}}
+.dock{position:fixed;z-index:40;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));display:none;gap:10px;padding:10px;border-radius:24px;background:rgba(18,18,19,.92);border:1px solid var(--line);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);transform:translateY(160%);transition:transform .6s var(--ease)}
+.dock.on{transform:none}
+.menu-open .dock{transform:translateY(160%)}
+.dock .btn{flex:1;--h:50px;padding:0 12px;font-size:14px}
+@media (max-width:760px){.dock{display:flex}}
+</style>
+<footer class="foot">
+  <div class="w foot-c">
+    <div><img src="img/logo.png" alt="Houston Phone Plug" width="600" height="458" loading="lazy"><p>Phone repair at our shop, or at your door. Houston, TX.</p></div>
+    <div><h4>Repairs</h4><ul><li><a href="#repairs">Screens</a></li><li><a href="#repairs">Back glass</a></li><li><a href="#repairs">Batteries</a></li><li><a href="#repairs">Water damage</a></li><li><a href="#repairs">iPad, MacBook and consoles</a></li></ul></div>
+    <div><h4>Visit</h4><ul><li>4819 Irvington Blvd</li><li>Houston, TX 77009</li><li><a href="tel:+18328197912">832-819-7912</a></li><li><a href="https://www.houstonphoneplug.net/s/shop" target="_blank" rel="noopener">Shop online</a></li></ul></div>
+    <div><h4>Follow</h4><ul><li><a href="https://www.instagram.com/houstonphoneplug_official" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@Houstonphoneplug" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.facebook.com/thehoustonphoneplug/" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.youtube.com/@HoustonPhonePlug" target="_blank" rel="noopener">YouTube</a></li></ul></div>
+  </div>
+  <div class="giant" id="giant" aria-hidden="true"><span class="g-l" data-t="Houston">Houston</span><span class="g-l" data-t="Phone Plug">Phone Plug</span></div>
+  <div class="w base"><span>© 2026 Houston Phone Plug LLC</span><span>4819 Irvington Blvd, Houston, TX 77009</span></div>
+</footer>
+<div class="dock" id="dock"><a class="btn ghost" href="tel:+18328197912">Call</a><a class="btn red" href="https://book.squareup.com/appointments/ca8n4oqy5g20go/location/LNBRVZ0SK0K5M/services" target="_blank" rel="noopener">Book a mobile repair</a></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+{
+const html=document.documentElement;
+html.classList.add('js');
+const $=(s,r=document)=>r.querySelector(s);
+const $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FINE=matchMedia('(hover: hover) and (pointer: fine)').matches;
+const clamp=(x,a=0,b=1)=>x<a?a:x>b?b:x;
+const lerp=(a,b,k)=>a+(b-a)*k;
+const ease=x=>{x=clamp(x);return x*x*(3-2*x);};
+const easeOut=x=>1-Math.pow(1-clamp(x),3);
+const backOut=x=>{x=clamp(x)-1;return 1+2.4*x*x*x+1.4*x*x;};
+const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const safe=(name,fn)=>{try{fn();}catch(err){if(window.console)console.warn(name,err);}};
+let mx=0,my=0,lenis=null,menuOpen=false,curTick=null,hero=null,heroVis=true;
+const stage=$('#stage'),track=$('#heroTrack'),nav=$('#nav'),prog=$('#prog'),dock=$('#dock'),burger=$('#burger'),stepsEl=$('#steps'),rail=$('#rail');
+let hb={top:0,h:1},docH=1,lastY=window.scrollY;
+
+/* intro */
+let preDone=false;
+const pre=$('#pre');
+const finishPre=()=>{if(preDone)return;preDone=true;if(pre)pre.classList.add('done');html.classList.add('ready');};
+safe('intro',()=>{
+  if(pre&&!RM){
+    const n=$('#preN'),bar=$('#preBar'),t0=performance.now(),D=1050;
+    const step=now=>{const k=clamp((now-t0)/D),e=1-Math.pow(1-k,3);n.textContent=String(Math.round(e*100)).padStart(3,'0');bar.style.transform='scaleX('+e.toFixed(3)+')';if(k<1)requestAnimationFrame(step);else setTimeout(finishPre,160);};
+    requestAnimationFrame(step);
+  }
+});
+setTimeout(finishPre,RM?0:2600);
+
+/* headings split into words, reveals, counters */
+function countUp(el){if(RM)return;const to=+el.dataset.count,pf=el.dataset.pre||'',t0=performance.now(),D=1700;const s=now=>{const k=clamp((now-t0)/D),e=k>=1?1:1-Math.pow(2,-10*k);el.textContent=pf+Math.round(to*e);if(k<1)requestAnimationFrame(s);};requestAnimationFrame(s);}
+safe('reveal',()=>{
+  $$('[data-split]').forEach(el=>{const t=el.textContent.trim().replace(/\s+/g,' ');el.setAttribute('aria-label',t);el.innerHTML=t.split(' ').map((w,i)=>'<span class="wd" aria-hidden="true"><span style="transition-delay:'+(i*55)+'ms">'+w+'</span></span>').join(' ');});
+  const revIO=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');revIO.unobserve(t);if(t.dataset.count!==undefined)countUp(t);});},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  $$('[data-r],[data-split],[data-count]').forEach(el=>revIO.observe(el));
+});
+
+/* smooth scroll (mouse and trackpad only) */
+safe('lenis',()=>{if(window.Lenis&&FINE&&!RM)lenis=new window.Lenis({lerp:.1,smoothWheel:true});});
+
+/* menu and in-page links */
+const setMenu=o=>{menuOpen=o;html.classList.toggle('menu-open',o);burger.setAttribute('aria-expanded',String(o));burger.setAttribute('aria-label',o?'Close menu':'Open menu');if(o)nav.classList.remove('hide');if(lenis){if(o)lenis.stop();else lenis.start();}};
+safe('menu',()=>{
+  burger.addEventListener('click',()=>setMenu(!menuOpen));
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&menuOpen)setMenu(false);});
+  document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1),t=id?document.getElementById(id):null;if(!t)return;e.preventDefault();if(menuOpen)setMenu(false);const y=id==='top'?0:t.getBoundingClientRect().top+window.scrollY;if(lenis)lenis.scrollTo(y,{duration:1.4});else window.scrollTo({top:y,behavior:RM?'auto':'smooth'});});
+});
+
+/* layout numbers */
+const measure=()=>{const r=track.getBoundingClientRect();hb={top:r.top+window.scrollY,h:r.height};docH=Math.max(1,document.documentElement.scrollHeight-innerHeight);};
+measure();addEventListener('resize',measure);addEventListener('load',measure);setInterval(measure,2000);
+function navTick(y,sh){const dy=y-lastY;if(y<30)nav.classList.remove('solid','hide');else{nav.classList.add('solid');if(!menuOpen){if(dy>5&&y>160)nav.classList.add('hide');else if(dy<-5)nav.classList.remove('hide');}}lastY=y;prog.style.transform='scaleX('+clamp(y/docH).toFixed(4)+')';dock.classList.toggle('on',y>hb.top+hb.h-sh*1.05);}
+
+/* open now, in Houston time */
+safe('status',()=>{
+  const HRS=[[600,1080],[600,1200],[600,1200],[600,1200],[600,1200],[600,1200],[600,1200]];
+  const fmt=m=>{const h=Math.floor(m/60),h12=h%12||12;return h12+' '+(h<12?'AM':'PM');};
+  const status=()=>{
+    let d=-1,m=NaN;
+    try{const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());const g=t=>(parts.find(x=>x.type===t)||{}).value;d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday'));m=(+g('hour')%24)*60+(+g('minute'));}catch(err){return;}
+    if(d<0||isNaN(m))return;
+    const o=HRS[d][0],c=HRS[d][1];let open=false,txt;
+    if(m>=o&&m<c){open=true;txt='Open now · until '+fmt(c);}else if(m<o)txt='Closed · opens '+fmt(o);else txt='Closed · opens tomorrow at '+fmt(HRS[(d+1)%7][0]);
+    $$('[data-status]').forEach(el=>{el.classList.toggle('open',open);const b=el.querySelector('b');if(b)b.textContent=txt;});
+    $$('#hrs [data-d]').forEach(el=>el.classList.toggle('td',+el.dataset.d===d));
+  };
+  status();setInterval(status,60000);
+});
+
+/* cursor, magnetic buttons, tilt cards */
+safe('pointer',()=>{
+  if(FINE)addEventListener('pointermove',e=>{mx=e.clientX/innerWidth*2-1;my=e.clientY/innerHeight*2-1;},{passive:true});
+  if(!FINE||RM)return;
+  const cd=$('#curDot'),cr=$('#curRing'),cl=$('#curLbl');let x=-100,y=-100,rx=-100,ry=-100;
+  html.classList.add('has-cur');
+  addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;x=e.clientX;y=e.clientY;cd.style.transform='translate('+x+'px,'+y+'px)';if(!html.classList.contains('cur-on')){html.classList.add('cur-on');rx=x;ry=y;}},{passive:true});
+  html.addEventListener('mouseleave',()=>html.classList.remove('cur-on'));
+  document.addEventListener('pointerover',e=>{const t=e.target.closest('a,button,[data-cursor]');const own=t&&t.dataset.cursor?t.dataset.cursor:'';const up=(!own&&t&&!t.matches('.btn,.arr,.chip,.badge'))?((t.closest('[data-cursor]')||{dataset:{}}).dataset.cursor||''):'';const lab=own||up;cr.classList.toggle('big',!!t);cr.classList.toggle('lab',!!lab);cl.textContent=lab;});
+  curTick=()=>{rx+=(x-rx)*.2;ry+=(y-ry)*.2;cr.style.transform='translate('+rx.toFixed(1)+'px,'+ry.toFixed(1)+'px)';};
+  $$('[data-mag]').forEach(el=>{el.addEventListener('pointermove',e=>{const b=el.getBoundingClientRect();el.style.transform='translate('+((e.clientX-b.left-b.width/2)*.22).toFixed(1)+'px,'+((e.clientY-b.top-b.height/2)*.3).toFixed(1)+'px)';});el.addEventListener('pointerleave',()=>{el.style.transform='';});});
+  $$('[data-tilt]').forEach(el=>{el.addEventListener('pointermove',e=>{const b=el.getBoundingClientRect(),px=(e.clientX-b.left)/b.width,py=(e.clientY-b.top)/b.height;el.style.setProperty('--tx',((px-.5)*12).toFixed(2)+'deg');el.style.setProperty('--ty',((.5-py)*12).toFixed(2)+'deg');el.style.setProperty('--gx',(px*100).toFixed(1)+'%');el.style.setProperty('--gy',(py*100).toFixed(1)+'%');el.classList.add('tilting');});el.addEventListener('pointerleave',()=>{el.style.setProperty('--tx','0deg');el.style.setProperty('--ty','0deg');el.classList.remove('tilting');});});
+});
+
+/* repair shelf: arrows, keys, drag */
+safe('shelf',()=>{
+  const shelf=$('#shelf'),prev=$('#prev'),next=$('#next'),cards=$$('.card',shelf);
+  const pad=()=>parseFloat(getComputedStyle(shelf).paddingLeft)||0;
+  const upd=()=>{const max=shelf.scrollWidth-shelf.clientWidth;prev.disabled=shelf.scrollLeft<=4;next.disabled=shelf.scrollLeft>=max-4;};
+  const go=dir=>{const w=cards[0].getBoundingClientRect().width+20,n=innerWidth>1000?2:1;shelf.scrollTo({left:shelf.scrollLeft+dir*w*n,behavior:RM?'auto':'smooth'});};
+  prev.addEventListener('click',()=>go(-1));next.addEventListener('click',()=>go(1));
+  shelf.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+  shelf.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1);}else if(e.key==='ArrowLeft'){e.preventDefault();go(-1);}});
+  let drag=null,moved=false;
+  shelf.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button!==0)return;drag={x:e.clientX,s:shelf.scrollLeft};moved=false;});
+  addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x;if(!moved&&Math.abs(dx)>6){moved=true;shelf.classList.add('dragging');}if(moved)shelf.scrollLeft=drag.s-dx;});
+  addEventListener('pointerup',()=>{if(!drag)return;drag=null;if(!moved)return;shelf.classList.remove('dragging');const pl=pad();let best=cards[0],bd=1e9;cards.forEach(c=>{const d=Math.abs(c.offsetLeft-pl-shelf.scrollLeft);if(d<bd){bd=d;best=c;}});shelf.scrollTo({left:best.offsetLeft-pl,behavior:'smooth'});setTimeout(()=>{moved=false;},60);});
+  shelf.addEventListener('click',e=>{if(moved){e.preventDefault();e.stopPropagation();}},true);
+});
+
+/* mobile repair steps */
+safe('steps',()=>{
+  const steps=$$('.step');if(!steps.length)return;
+  let cur=-1;
+  const pick=()=>{const mid=innerHeight*.5;let best=0,bd=1e9;steps.forEach((s,i)=>{const r=s.getBoundingClientRect(),d=Math.abs(r.top+r.height/2-mid);if(d<bd){bd=d;best=i;}});if(best!==cur){cur=best;steps.forEach((s,i)=>s.classList.toggle('act',i===best));}};
+  pick();addEventListener('scroll',pick,{passive:true});addEventListener('resize',pick);
+});
+
+/* 3D service map */
+safe('map',()=>{
+  const map=$('#map'),chips=$$('.chip'),order=chips.map(c=>c.dataset.city);let auto=true,ai=0;
+  const setCity=c=>{map.dataset.on=c;chips.forEach(ch=>ch.setAttribute('aria-pressed',String(ch.dataset.city===c)));};
+  chips.forEach(ch=>{const f=()=>{auto=false;setCity(ch.dataset.city);};ch.addEventListener('click',f);ch.addEventListener('mouseenter',f);ch.addEventListener('focus',f);});
+  if(!RM)setInterval(()=>{if(!auto)return;ai=(ai+1)%order.length;setCity(order[ai]);},2800);
+  const mw=$('#mapw');
+  if(FINE&&!RM){mw.addEventListener('pointermove',e=>{const b=mw.getBoundingClientRect(),px=(e.clientX-b.left)/b.width-.5,py=(e.clientY-b.top)/b.height-.5;map.style.setProperty('--rz',(-9+px*10).toFixed(2)+'deg');map.style.setProperty('--rx',(40-py*10).toFixed(2)+'deg');});mw.addEventListener('pointerleave',()=>{map.style.removeProperty('--rz');map.style.removeProperty('--rx');});}
+  if(RM){const sv=$('#mapSvg');if(sv&&sv.pauseAnimations)sv.pauseAnimations();}
+});
+
+/* ================= 3D hero: an iPhone 17 Pro Max screen replacement, scrubbed by scroll ================= */
+const PW=.78,PH=1.634,PT=.0875,PR=.125,ZF=PT/2,RIM=.0085,WALL=.026,DT=.014,ZS=ZF-DT,ZB=-ZF+.008,ZT=ZS-.0006;
+const DW=PW-2*RIM-.001,DH=PH-2*RIM-.001,DR=PR-RIM-.0005,FIN=0x3c4b6e,TANH=Math.tan(Math.PI/12),TMAX=10,OPEN=1.78;
+const STEPS=[[.9,1.8],[1.8,3.4],[3.4,4.65],[4.65,6.4],[6.4,7.8],[7.8,8.9]];
+const LOGO=new Image();LOGO.src='data:image/png;base64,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';
+const VS='varying vec2 vUv;void main(){vUv=uv;gl_Position=vec4(position.xy,0.,1.);}';
+const FS=`uniform float uT;uniform float uP;uniform vec2 uRes;uniform vec2 uC;uniform vec2 uM;varying vec2 vUv;
+vec3 mod289(vec3 x){return x-floor(x*(1./289.))*289.;}
+vec4 mod289(vec4 x){return x-floor(x*(1./289.))*289.;}
+vec4 permute(vec4 x){return mod289(((x*34.)+1.)*x);}
+vec4 taylorInvSqrt(vec4 r){return 1.79284291400159-.85373472095314*r;}
+float snoise(vec3 v){
+ const vec2 C=vec2(1./6.,1./3.);const vec4 D=vec4(0.,.5,1.,2.);
+ vec3 i=floor(v+dot(v,C.yyy));vec3 x0=v-i+dot(i,C.xxx);
+ vec3 g=step(x0.yzx,x0.xyz);vec3 l=1.-g;vec3 i1=min(g.xyz,l.zxy);vec3 i2=max(g.xyz,l.zxy);
+ vec3 x1=x0-i1+C.xxx;vec3 x2=x0-i2+C.yyy;vec3 x3=x0-D.yyy;
+ i=mod289(i);
+ vec4 p=permute(permute(permute(i.z+vec4(0.,i1.z,i2.z,1.))+i.y+vec4(0.,i1.y,i2.y,1.))+i.x+vec4(0.,i1.x,i2.x,1.));
+ float n_=.142857142857;vec3 ns=n_*D.wyz-D.xzx;
+ vec4 j=p-49.*floor(p*ns.z*ns.z);vec4 x_=floor(j*ns.z);vec4 y_=floor(j-7.*x_);
+ vec4 x=x_*ns.x+ns.yyyy;vec4 y=y_*ns.x+ns.yyyy;vec4 h=1.-abs(x)-abs(y);
+ vec4 b0=vec4(x.xy,y.xy);vec4 b1=vec4(x.zw,y.zw);
+ vec4 s0=floor(b0)*2.+1.;vec4 s1=floor(b1)*2.+1.;vec4 sh=-step(h,vec4(0.));
+ vec4 a0=b0.xzyw+s0.xzyw*sh.xxyy;vec4 a1=b1.xzyw+s1.xzyw*sh.zzww;
+ vec3 p0=vec3(a0.xy,h.x);vec3 p1=vec3(a0.zw,h.y);vec3 p2=vec3(a1.xy,h.z);vec3 p3=vec3(a1.zw,h.w);
+ vec4 norm=taylorInvSqrt(vec4(dot(p0,p0),dot(p1,p1),dot(p2,p2),dot(p3,p3)));
+ p0*=norm.x;p1*=norm.y;p2*=norm.z;p3*=norm.w;
+ vec4 m=max(.6-vec4(dot(x0,x0),dot(x1,x1),dot(x2,x2),dot(x3,x3)),0.);m=m*m;
+ return 42.*dot(m*m,vec4(dot(p0,x0),dot(p1,x1),dot(p2,x2),dot(p3,x3)));
+}
+void main(){
+ vec2 uv=vUv;float ar=uRes.x/max(uRes.y,1.);
+ vec2 p=vec2(uv.x*ar,uv.y);float t=uT*.05;
+ vec2 q=vec2(snoise(vec3(p*.9,t)),snoise(vec3(p*.9+5.2,t+1.3)));
+ float n=snoise(vec3(p*1.2+q*1.1+uM*.12,t*1.4));
+ float n2=snoise(vec3(p*2.6-q*.7,t*1.9+7.));
+ float f=n*.5+.5;
+ vec3 c0=vec3(.024,.022,.024);vec3 c1=vec3(.2,.012,.025);vec3 c2=vec3(.89,.086,.12);vec3 c3=vec3(1.,.38,.24);
+ vec3 col=mix(c0,c1,smoothstep(.2,.72,f));
+ col=mix(col,c2,smoothstep(.64,.98,f+n2*.14)*.75);
+ col=mix(col,c3,smoothstep(.92,1.08,f+n2*.12)*.4);
+ float rb=uv.y-(.16+.44*uv.x)+.07*n;col+=c2*exp(-rb*rb*55.)*.22;
+ vec2 d=(uv-uC)*vec2(ar,1.);float spot=exp(-dot(d,d)*1.5);
+ col*=mix(.28,1.12,spot);col+=c2*spot*.05+vec3(1.,.3,.22)*uP*spot*.2;
+ vec2 vg=uv-.5;col*=1.-dot(vg,vg)*.85;
+ float gr=fract(sin(dot(gl_FragCoord.xy,vec2(12.9898,78.233)))*43758.5453);col+=(gr-.5)*.02;
+ gl_FragColor=vec4(max(col,vec3(0.)),1.);
+}`;
+function seeded(s){return function(){s=(s*16807)%2147483647;return (s-1)/2147483646;};}
+function rrect(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath();}
+function makeCracks(W,H){
+  const r=seeded(11),segs=[],cx=W*.64,cy=H*.34,k=W/512;
+  const walk=(x,y,a,len,d)=>{let px=x,py=y;for(let i=0;i<len;i++){a+=(r()-.5)*.45;const L=(18+r()*36)*k;const nx=px+Math.cos(a)*L,ny=py+Math.sin(a)*L;segs.push([px,py,nx,ny,d]);px=nx;py=ny;if(d<2&&r()<.16)walk(px,py,a+(r()-.5)*1.7,Math.floor(len*.5),d+1);if(px<0||px>W||py<0||py>H)break;}};
+  for(let i=0;i<16;i++)walk(cx,cy,i/16*Math.PI*2+r()*.3,44,0);
+  const rings=[];for(let i=0;i<3;i++){const R=(22+i*28+r()*10)*k,pts=[];for(let j=0;j<=20;j++){const a=j/20*Math.PI*2;pts.push([cx+Math.cos(a)*R*(1+(r()-.5)*.28),cy+Math.sin(a)*R*(1+(r()-.5)*.28)]);}rings.push(pts);}
+  const bars=[];for(let i=0;i<5;i++)bars.push([r()*W,(1+r()*3)*k,['#00ff9c','#ff2bd6','#ffffff','#00c8ff','#ffe600'][i]]);
+  return {segs,rings,cx,cy,bars};
+}
+function paintScreen(P,mode,sweep){
+  const c=P.ctx,W=P.SW,H=P.SH,k=W/512,now=new Date(),hh=now.getHours()%12||12,mm=String(now.getMinutes()).padStart(2,'0');
+  c.save();c.fillStyle='#000';c.fillRect(0,0,W,H);
+  rrect(c,8*k,8*k,W-16*k,H-16*k,58*k);c.clip();
+  if(mode==='off'){const g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,'#0b0b0d');g.addColorStop(.5,'#030304');g.addColorStop(1,'#0c0c0f');c.fillStyle=g;c.fillRect(0,0,W,H);}
+  else if(mode==='boot'){c.fillStyle='#000';c.fillRect(0,0,W,H);if(LOGO.naturalWidth){const w=W*.56,h=w*LOGO.naturalHeight/LOGO.naturalWidth;c.drawImage(LOGO,(W-w)/2,(H-h)/2,w,h);}}
+  else{
+    const bright=mode==='fixed',g=c.createLinearGradient(0,0,0,H);
+    g.addColorStop(0,bright?'#2a0709':'#0d0405');g.addColorStop(.5,bright?'#8a0f15':'#1a0708');g.addColorStop(1,'#040404');c.fillStyle=g;c.fillRect(0,0,W,H);
+    const rg=c.createRadialGradient(W*.25,H*.78,10,W*.25,H*.78,W*1.1);rg.addColorStop(0,bright?'rgba(255,72,72,.6)':'rgba(255,60,60,.1)');rg.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=rg;c.fillRect(0,0,W,H);
+    c.fillStyle=bright?'#fff':'rgba(255,255,255,.45)';c.textAlign='center';
+    c.font='600 '+(28*k)+'px Inter, Arial, sans-serif';c.fillText(now.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}),W/2,H*.15);
+    c.font='800 '+(146*k)+'px Archivo, "Arial Black", sans-serif';c.fillText(hh+':'+mm,W/2,H*.285);
+    if(LOGO.naturalWidth){c.globalAlpha=bright?.95:.3;const w=W*.52,h=w*LOGO.naturalHeight/LOGO.naturalWidth;c.drawImage(LOGO,(W-w)/2,H*.5,w,h);c.globalAlpha=1;}
+    if(bright){c.fillStyle='rgba(255,255,255,.13)';rrect(c,W*.12,H*.845,W*.76,84*k,26*k);c.fill();c.fillStyle='#fff';c.font='700 '+(29*k)+'px Inter, Arial, sans-serif';c.fillText('✓  Repaired on the spot',W/2,H*.845+53*k);}
+    else{
+      const q=P.crk;c.lineCap='round';
+      const bl=c.createRadialGradient(q.cx,q.cy,0,q.cx,q.cy,150*k);bl.addColorStop(0,'rgba(0,0,0,.95)');bl.addColorStop(.5,'rgba(0,0,0,.55)');bl.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=bl;c.fillRect(0,0,W,H);
+      q.bars.forEach(b=>{c.fillStyle=b[2];c.globalAlpha=.5;c.fillRect(b[0],0,b[1],H);});c.globalAlpha=1;
+      for(const s of q.segs){c.strokeStyle='rgba(0,0,0,.7)';c.lineWidth=(s[4]?2.6:4.2)*k;c.beginPath();c.moveTo(s[0]+2*k,s[1]+2*k);c.lineTo(s[2]+2*k,s[3]+2*k);c.stroke();}
+      for(const s of q.segs){c.strokeStyle=s[4]?'rgba(255,255,255,.55)':'rgba(255,255,255,.92)';c.lineWidth=(s[4]?1.2:2)*k;c.beginPath();c.moveTo(s[0],s[1]);c.lineTo(s[2],s[3]);c.stroke();}
+      for(const ring of q.rings){c.strokeStyle='rgba(255,255,255,.7)';c.lineWidth=1.6*k;c.beginPath();ring.forEach((p,i)=>i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1]));c.stroke();}
+      const gl=c.createRadialGradient(q.cx,q.cy,0,q.cx,q.cy,60*k);gl.addColorStop(0,'rgba(255,255,255,.6)');gl.addColorStop(1,'rgba(255,255,255,0)');c.fillStyle=gl;c.beginPath();c.arc(q.cx,q.cy,60*k,0,7);c.fill();
+    }
+  }
+  if(sweep!=null){const y=H*sweep,g=c.createLinearGradient(0,y-H*.25,0,y+H*.05);g.addColorStop(0,'rgba(255,255,255,0)');g.addColorStop(.8,'rgba(255,255,255,.35)');g.addColorStop(1,'rgba(255,255,255,0)');c.fillStyle=g;c.fillRect(0,y-H*.25,W,H*.3);}
+  if(mode==='off'){c.fillStyle='#1b1b1e';c.beginPath();c.arc(W/2+34*k,41*k,10*k,0,7);c.fill();c.fillStyle='#050608';c.beginPath();c.arc(W/2+34*k,41*k,7*k,0,7);c.fill();}
+  else{c.fillStyle='#000';rrect(c,W/2-56*k,24*k,112*k,34*k,17*k);c.fill();c.fillStyle='#0d1424';c.beginPath();c.arc(W/2+34*k,41*k,8*k,0,7);c.fill();}
+  c.restore();
+  const sh=c.createLinearGradient(0,0,W,H*.6);sh.addColorStop(0,'rgba(255,255,255,.07)');sh.addColorStop(.35,'rgba(255,255,255,0)');c.fillStyle=sh;c.fillRect(0,0,W,H);
+  P.tex.needsUpdate=true;
+}
+/* canvas art for the parts: colour maps, and roughness (green) / metalness (blue) maps */
+function paintTray(c,W,H,orm){
+  const X=x=>(x+.34)/.675*W,Y=y=>(.6-y)/1.26*H,S=s=>s/.675*W;
+  c.fillStyle=orm?'rgb(0,105,110)':'#3b3c41';c.fillRect(0,0,W,H);
+  if(!orm){
+    const g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,'rgba(255,255,255,.05)');g.addColorStop(.5,'rgba(255,255,255,0)');g.addColorStop(1,'rgba(255,255,255,.03)');c.fillStyle=g;c.fillRect(0,0,W,H);
+    const q=seeded(5);for(let i=0;i<900;i++){c.fillStyle='rgba(255,255,255,'+(q()*.018).toFixed(3)+')';c.fillRect(q()*W,q()*H,1,6+q()*40);}
+    c.strokeStyle='rgba(255,255,255,.1)';c.lineWidth=S(.003);c.strokeRect(X(-.322),Y(.582),S(.64),S(1.224));
+  }
+  c.fillStyle=orm?'rgb(0,195,0)':'rgba(205,205,210,.9)';
+  const qx=X(.19),qy=Y(.58),m=S(.0034),q2=seeded(9);
+  for(let i=0;i<16;i++)for(let j=0;j<9;j++){const e=i===0||j===8||(j===0&&i%2===0)||(i===15&&j%2===1);if(e||q2()<.45)c.fillRect(qx+i*m,qy+j*m,m*.94,m*.94);}
+}
+function paintBack(c,W,H,orm){
+  const X=x=>(.5-x/DW)*W,Y=y=>(.5-y/DH)*H,S=s=>s/DW*W;
+  c.fillStyle=orm?'rgb(0,92,255)':'#a9abb0';c.fillRect(0,0,W,H);
+  if(!orm){const q=seeded(21);for(let i=0;i<1100;i++){c.fillStyle='rgba(255,255,255,'+(q()*.06).toFixed(3)+')';c.fillRect(q()*W,q()*H,40+q()*170,1);}}
+  const blk=orm?'rgb(0,215,0)':'#121214';
+  c.fillStyle=blk;rrect(c,S(.012),S(.012),W-S(.024),H*.6,S(.05));c.fill();
+  rrect(c,W*.3,H*.5,W*.7-S(.012),H*.5-S(.012),S(.05));c.fill();
+  if(!orm){const g=c.createLinearGradient(0,0,W,0);g.addColorStop(0,'rgba(255,255,255,.035)');g.addColorStop(1,'rgba(255,255,255,0)');c.fillStyle=g;rrect(c,S(.012),S(.012),W-S(.024),H*.6,S(.05));c.fill();}
+  // white labels and barcodes
+  const lab=(x,y,w,h)=>{c.fillStyle=orm?'rgb(0,175,0)':'#e9e9ea';c.fillRect(x,y,w,h);if(orm)return;c.fillStyle='#222';const q=seeded(Math.round(x+y));let px=x+w*.08;while(px<x+w*.92){const bw=1+q()*3;c.fillRect(px,y+h*.2,bw,h*.45);px+=bw+1+q()*2.5;}c.fillRect(x+w*.08,y+h*.74,w*.55,h*.1);};
+  lab(W*.16,H*.1,W*.32,H*.042);lab(W*.58,H*.74,W*.2,H*.03);
+  // copper tape near the bottom edge
+  c.fillStyle=orm?'rgb(0,100,255)':'#b8743d';c.fillRect(W*.38,H*.935,W*.42,H*.013);
+  // flexes glued along the hinge side
+  const fx=orm?'rgb(0,120,40)':'#1c1c1f';c.fillStyle=fx;
+  c.fillRect(X(-DW/2+.11),Y(.43+.028),S(.11),S(.056));c.fillRect(X(-DW/2+.05),Y(.355+.013),S(.05),S(.026));
+  c.fillStyle=orm?'rgb(0,90,255)':'#c4c6cb';c.fillRect(X(-DW/2+.1),Y(.43+.024),S(.032),S(.048));
+  // front sensors bracket at the top, with its flex running to the hinge side
+  c.strokeStyle=fx;c.lineWidth=S(.012);c.beginPath();c.moveTo(X(0),Y(.764));c.lineTo(X(-.35),Y(.764));c.lineTo(X(-.35),Y(.355));c.lineTo(X(-DW/2+.02),Y(.355));c.stroke();
+  c.fillStyle=orm?'rgb(0,90,255)':'#c9cbd0';rrect(c,X(.06),Y(.79),S(.12),S(.05),S(.008));c.fill();
+  if(!orm){c.fillStyle='#55575c';[X(.045),X(-.045)].forEach(px=>{c.beginPath();c.arc(px,Y(.765),S(.0045),0,7);c.fill();});}
+}
+function paintPocket(c,W,H){
+  const X=x=>(x+.36)/.29*W,Y=y=>(.525-y)/.38*H,S=s=>s/.29*W;
+  c.fillStyle='#131416';c.fillRect(0,0,W,H);
+  c.fillStyle='#0b0b0c';c.fillRect(0,Y(.47),X(-.24),S(.16));c.fillRect(0,Y(.37),X(-.24),S(.035));
+  const q=seeded(31);
+  for(let i=0;i<70;i++){const w=S(.003+q()*.008),h=S(.002+q()*.005);c.fillStyle=['#2b2b2f','#8e9095','#b0874a','#1b1b1e','#cfd0d3','#3d3324'][i%6];c.fillRect(X(-.2)+q()*S(.12),Y(.5)+q()*S(.34),w,h);}
+  c.fillStyle='#c8a046';for(let i=0;i<12;i++){c.beginPath();c.arc(X(-.2)+q()*S(.12),q()*H,S(.0018),0,7);c.fill();}
+}
+function paintTaptic(c,W,H){c.fillStyle='#141416';c.fillRect(0,0,W,H);c.fillStyle='rgba(185,185,190,.75)';c.font='600 '+Math.round(H*.24)+'px Inter, Arial, sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText('TAPTIC ENGINE',W*.5,H*.5);}
+function paintLabel(c,W,H){c.fillStyle='#ececec';c.fillRect(0,0,W,H);c.fillStyle='#1d1d1d';const q=seeded(4);let x=W*.06;while(x<W*.6){const b=1+q()*3;c.fillRect(x,H*.16,b,H*.46);x+=b+1+q()*2.6;}c.fillRect(W*.06,H*.72,W*.5,H*.08);for(let i=0;i<7;i++)for(let j=0;j<7;j++)if(q()<.55||i===0||j===0)c.fillRect(W*.7+i*W*.032,H*.14+j*W*.032,W*.03,W*.03);}
+function paintMesh(c,W,H){c.fillStyle='#17171a';c.fillRect(0,0,W,H);c.fillStyle='#2c2c31';for(let y=4;y<H;y+=7)for(let x=4+(y%14?3:0);x<W;x+=7){c.beginPath();c.arc(x,y,1.6,0,7);c.fill();}}
+function paintScrew(c,W,kind){
+  const g=c.createRadialGradient(W*.42,W*.38,0,W/2,W/2,W*.5);g.addColorStop(0,'#f4f5f7');g.addColorStop(.7,'#a8aab0');g.addColorStop(1,'#7c7e84');c.fillStyle=g;c.fillRect(0,0,W,W);
+  c.fillStyle='#1a1a1c';c.save();c.translate(W/2,W/2);
+  if(kind==='cross'){c.fillRect(-W*.07,-W*.3,W*.14,W*.6);c.fillRect(-W*.3,-W*.07,W*.6,W*.14);}
+  else{const n=kind==='penta'?5:6;c.beginPath();for(let i=0;i<n*2;i++){const a=i/(n*2)*Math.PI*2,rr=i%2?W*.13:W*.27;c.lineTo(Math.cos(a)*rr,Math.sin(a)*rr);}c.closePath();c.fill();}
+  c.restore();
+}
+function initHero(){
+  const T3=window.THREE,cv=$('#gl'),LOW=!FINE||innerWidth<820;
+  const r=new T3.WebGLRenderer({canvas:cv,antialias:true,alpha:false,powerPreference:'high-performance'});
+  r.setPixelRatio(Math.min(window.devicePixelRatio||1,LOW?1.5:1.6));
+  r.outputEncoding=T3.sRGBEncoding;r.toneMapping=T3.ACESFilmicToneMapping;r.toneMappingExposure=1.04;r.autoClear=false;r.setClearColor(0x060606,1);
+  r.shadowMap.enabled=true;r.shadowMap.type=T3.PCFShadowMap;
+  const aniso=Math.min(8,r.capabilities.getMaxAnisotropy());
+  const V=(x=0,y=0,z=0)=>new T3.Vector3(x,y,z);
+  const tex=(w,h,draw,lin)=>{const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);const t=new T3.CanvasTexture(c);if(!lin)t.encoding=T3.sRGBEncoding;t.anisotropy=aniso;return t;};
+  const rr=(w,h,rad,cx=0,cy=0,path)=>{const s=path||new T3.Shape(),x=w/2,y=h/2,q=Math.max(.0002,Math.min(rad,x-1e-4,y-1e-4));s.moveTo(cx-x+q,cy-y);s.lineTo(cx+x-q,cy-y);s.absarc(cx+x-q,cy-y+q,q,-Math.PI/2,0,false);s.lineTo(cx+x,cy+y-q);s.absarc(cx+x-q,cy+y-q,q,0,Math.PI/2,false);s.lineTo(cx-x+q,cy+y);s.absarc(cx-x+q,cy+y-q,q,Math.PI/2,Math.PI,false);s.lineTo(cx-x,cy-y+q);s.absarc(cx-x+q,cy-y+q,q,Math.PI,Math.PI*1.5,false);return s;};
+  const uvMap=(g,x0,y0,w,h)=>{const p=g.attributes.position,uv=g.attributes.uv;for(let i=0;i<p.count;i++)uv.setXY(i,(p.getX(i)-x0)/w,(p.getY(i)-y0)/h);uv.needsUpdate=true;return g;};
+  const box=(w,h,d,rad,b=0,cx=0,cy=0,z0=0)=>{b=Math.min(b,d/2-1e-5,w/4,h/4);const g=new T3.ExtrudeGeometry(rr(w-2*b,h-2*b,Math.max(rad-b,.0003)),{depth:Math.max(d-2*b,1e-5),bevelEnabled:b>0,bevelThickness:b,bevelSize:b,bevelSegments:b>0?2:1,curveSegments:rad>.03?12:5});g.translate(cx,cy,z0+b);return uvMap(g,cx-w/2,cy-h/2,w,h);};
+  const flatG=(w,h,rad,uw,uh)=>uvMap(new T3.ShapeGeometry(rr(w,h,rad),24),-uw/2,-uh/2,uw,uh);
+  const cylZ=(rad,h,x,y,z0,seg=20)=>new T3.CylinderGeometry(rad,rad,h,seg).rotateX(Math.PI/2).translate(x,y,z0+h/2);
+  const merge=list=>{let n=0;const gs=list.map(g=>{const q=g.index?g.toNonIndexed():g;n+=q.attributes.position.count;return q;});const pos=new Float32Array(n*3),nor=new Float32Array(n*3),uv=new Float32Array(n*2);let o=0;gs.forEach(q=>{const c=q.attributes.position.count;pos.set(q.attributes.position.array,o*3);nor.set(q.attributes.normal.array,o*3);if(q.attributes.uv)uv.set(q.attributes.uv.array,o*2);o+=c;});const g=new T3.BufferGeometry();g.setAttribute('position',new T3.BufferAttribute(pos,3));g.setAttribute('normal',new T3.BufferAttribute(nor,3));g.setAttribute('uv',new T3.BufferAttribute(uv,2));return g;};
+  const screwG=(rad,h)=>{const s=new T3.CylinderGeometry(rad,rad*1.05,h,18,1,true).rotateX(Math.PI/2).translate(0,0,h/2);const uv=s.attributes.uv;for(let i=0;i<uv.count;i++)uv.setXY(i,.03,.03);return merge([s,new T3.CircleGeometry(rad,18).translate(0,0,h)]);};
+  // sweep a profile around a rounded rectangle: used for the aluminium unibody
+  const sweep=(hw,hh,rad,prof,M)=>{
+    const cx=hw-rad,cy=hh-rad,base=[];
+    [[cx,cy],[-cx,cy],[-cx,-cy],[cx,-cy]].forEach(([ox,oy],q)=>{for(let i=0;i<=M;i++){const a=(q+i/M)*Math.PI/2;base.push([ox,oy,Math.cos(a),Math.sin(a)]);}});
+    const N=base.length,pos=[],nor=[],idx=[];
+    prof.forEach(([d,z,nd,nz])=>{const L=Math.hypot(nd,nz)||1;base.forEach(([ox,oy,c,s])=>{pos.push(ox+c*(rad-d),oy+s*(rad-d),z);nor.push(-nd/L*c,-nd/L*s,nz/L);});});
+    const pv=k=>V(pos[k*3],pos[k*3+1],pos[k*3+2]);
+    for(let j=0;j<prof.length-1;j++){
+      const A=prof[j],B=prof[j+1];if(Math.abs(A[0]-B[0])<1e-7&&Math.abs(A[1]-B[1])<1e-7)continue;
+      const a=j*N,fn=pv(a+1).sub(pv(a)).cross(pv((j+1)*N+1).sub(pv(a))),flip=fn.dot(V(nor[a*3],nor[a*3+1],nor[a*3+2]))<0;
+      for(let i=0;i<N;i++){const i2=(i+1)%N,p0=j*N+i,p1=j*N+i2,p2=(j+1)*N+i2,p3=(j+1)*N+i;if(flip)idx.push(p0,p2,p1,p0,p3,p2);else idx.push(p0,p1,p2,p0,p2,p3);}
+    }
+    const g=new T3.BufferGeometry();g.setAttribute('position',new T3.Float32BufferAttribute(pos,3));g.setAttribute('normal',new T3.Float32BufferAttribute(nor,3));g.setAttribute('uv',new T3.Float32BufferAttribute(new Array(pos.length/3*2).fill(.5),2));g.setIndex(idx);return g;
+  };
+  // flowing red background
+  const bgS=new T3.Scene(),bgC=new T3.OrthographicCamera(-1,1,1,-1,0,1);
+  const U={uT:{value:0},uRes:{value:new T3.Vector2(1,1)},uC:{value:new T3.Vector2(.7,.5)},uM:{value:new T3.Vector2(0,0)},uP:{value:0}};
+  bgS.add(new T3.Mesh(new T3.PlaneGeometry(2,2),new T3.ShaderMaterial({uniforms:U,vertexShader:VS,fragmentShader:FS,depthTest:false,depthWrite:false})));
+  // studio: soft boxes for reflections, one shadow-casting key light
+  const scene=new T3.Scene();
+  const pm=new T3.PMREMGenerator(r),es=new T3.Scene();
+  es.add(new T3.Mesh(new T3.BoxGeometry(24,24,24),new T3.MeshBasicMaterial({color:0x070708,side:T3.BackSide})));
+  const panel=(c,s,x,y,z,w,h)=>{const m=new T3.Mesh(new T3.PlaneGeometry(w,h),new T3.MeshBasicMaterial({color:new T3.Color(c).multiplyScalar(s),side:T3.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,0,0);es.add(m);};
+  panel(0xffffff,1.5,-4,5,5,7,3);panel(0xffffff,1.15,6,1,3,1.6,9);panel(0xffffff,.65,-6,-1,2,1.4,8);panel(0x909090,.45,0,-7,3,12,2);panel(0xff2a2a,.9,-4,-5,1,3,1.6);panel(0xbdbdbd,1,0,8,-3,10,3);panel(0xff3030,.8,6,-2,-4,3,7);panel(0xffffff,.9,2,3,-7,4,3);panel(0xffffff,.5,0,1.5,9,9,5);
+  scene.environment=pm.fromScene(es,.02).texture;pm.dispose();
+  scene.add(new T3.HemisphereLight(0xffffff,0x1d1416,.62));
+  const key=new T3.DirectionalLight(0xffffff,1.55);key.position.set(.6,1.6,4.2);key.castShadow=true;
+  const SZ=LOW?1024:2048;key.shadow.mapSize.set(SZ,SZ);const sc=key.shadow.camera;sc.left=-1.25;sc.right=1.25;sc.top=1.25;sc.bottom=-1.25;sc.near=.5;sc.far=9;sc.updateProjectionMatrix();
+  key.shadow.bias=LOW?-.0006:-.0003;key.shadow.normalBias=LOW?.008:.005;key.shadow.radius=4;scene.add(key);
+  const fill=new T3.DirectionalLight(0xffffff,.55);fill.position.set(-3,.6,2.2);scene.add(fill);const top=new T3.DirectionalLight(0xffffff,.45);top.position.set(.5,4,1.2);scene.add(top);
+  const back=new T3.DirectionalLight(0xffffff,.45);back.position.set(-1.5,1.2,-4);scene.add(back);
+  const rim=new T3.PointLight(0xe0242b,1.8,9);rim.position.set(-2,-1.2,-1.5);scene.add(rim);
+  const rim2=new T3.PointLight(0xff2a2a,1,9);rim2.position.set(1.6,.8,-2.6);scene.add(rim2);
+  const cam=new T3.PerspectiveCamera(30,1,.05,60);
+  // materials
+  const M=o=>new T3.MeshStandardMaterial(o);
+  const alu=M({color:FIN,metalness:1,roughness:.34}),aluIn=M({color:0x4d6595,metalness:1,roughness:.42});
+  const steel=M({color:0xcbcdd2,metalness:1,roughness:.27}),steelDk=M({color:0x8f9197,metalness:1,roughness:.36});
+  const blackP=M({color:0x111113,metalness:0,roughness:.62}),blackG=M({color:0x0b0b0c,metalness:.25,roughness:.3});
+  const gold=M({color:0xd9ae57,metalness:1,roughness:.3}),flexMat=M({color:0x0a0a0b,metalness:0,roughness:.6,side:T3.DoubleSide,envMapIntensity:.45});
+  const crossMat=M({map:tex(64,64,(c,w)=>paintScrew(c,w,'cross')),metalness:1,roughness:.3});
+  const torxMat=M({map:tex(64,64,(c,w)=>paintScrew(c,w,'torx')),metalness:1,roughness:.3});
+  const pentaMat=M({map:tex(64,64,(c,w)=>paintScrew(c,w,'penta')),metalness:1,roughness:.3});
+  const labelMat=M({map:tex(256,96,paintLabel),roughness:.6,metalness:0});
+  const tapMat=M({map:tex(512,170,paintTaptic),roughness:.55,metalness:.2});
+  const meshMat=M({map:tex(256,160,paintMesh),roughness:.75,metalness:.1});
+  const trayTop=M({map:tex(512,956,(c,w,h)=>paintTray(c,w,h,false)),roughnessMap:tex(512,956,(c,w,h)=>paintTray(c,w,h,true),true),metalness:1,roughness:1});
+  trayTop.metalnessMap=trayTop.roughnessMap;
+  const traySide=M({color:0x55575d,metalness:.6,roughness:.4});
+  const pcbMat=M({map:tex(256,336,paintPocket),roughness:.5,metalness:.35});
+  const backMat=M({map:tex(512,1086,(c,w,h)=>paintBack(c,w,h,false)),roughnessMap:tex(512,1086,(c,w,h)=>paintBack(c,w,h,true),true),metalness:1,roughness:1});
+  backMat.metalnessMap=backMat.roughnessMap;backMat.envMapIntensity=.7;
+  const edgeMat=M({color:0x0b0b0d,metalness:.4,roughness:.2});
+  const lensTex=tex(256,256,(x,s)=>{let g=x.createRadialGradient(s/2,s/2,0,s/2,s/2,s/2);g.addColorStop(0,'#1a2240');g.addColorStop(.35,'#0a0d1c');g.addColorStop(.62,'#020205');g.addColorStop(.8,'#15151a');g.addColorStop(.86,'#050506');g.addColorStop(1,'#1d1d22');x.fillStyle=g;x.beginPath();x.arc(s/2,s/2,s/2,0,7);x.fill();x.strokeStyle='rgba(120,140,255,.25)';x.lineWidth=3;x.beginPath();x.arc(s/2,s/2,s*.2,0,7);x.stroke();g=x.createRadialGradient(s*.36,s*.33,0,s*.36,s*.33,s*.14);g.addColorStop(0,'rgba(255,255,255,.85)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.beginPath();x.arc(s*.36,s*.33,s*.14,0,7);x.fill();});
+  const lensMat=M({color:0x000000,emissiveMap:lensTex,emissive:0xffffff,roughness:.04,metalness:.1});lensMat.toneMapped=false;
+  const G=new T3.Group();scene.add(G);
+  const sh=(m,c=true,rc=true)=>{m.castShadow=c;m.receiveShadow=rc;return m;};
+  // ---- aluminium unibody: outer skin, inner walls, display ledge, floor ----
+  const rf=.0055,rb=.0075,prO=[[RIM,ZF-.0004,0,1]];
+  for(let i=0;i<=8;i++){const b=i/8*Math.PI/2,s=Math.sin(b),c=Math.cos(b);prO.push([rf-rf*s,ZF-.0004-rf+rf*c,-s,c]);}
+  prO.push([0,-ZF+rb,-1,0]);
+  for(let i=0;i<=8;i++){const b=i/8*Math.PI/2,s=Math.sin(b),c=Math.cos(b);prO.push([rb-rb*c,-ZF+rb-rb*s,-c,-s]);}
+  const prI=[[RIM,ZF-.0004,1,0],[RIM,ZS,1,0],[RIM,ZS,0,1],[WALL,ZS,0,1],[WALL,ZS,1,0],[WALL,ZB,1,0]];
+  G.add(sh(new T3.Mesh(sweep(PW/2,PH/2,PR,prO,10),alu)));
+  G.add(sh(new T3.Mesh(sweep(PW/2,PH/2,PR,prI,10),aluIn)));
+  G.add(sh(new T3.Mesh(new T3.ShapeGeometry(rr(PW-2*rb,PH-2*rb,PR-rb),24).rotateY(Math.PI).translate(0,0,-ZF),alu)));
+  G.add(sh(new T3.Mesh(new T3.ShapeGeometry(rr(PW-2*WALL,PH-2*WALL,PR-WALL),24).translate(0,0,ZB),aluIn),false,true));
+  // back: Ceramic Shield panel, camera plateau, lenses, flash, LiDAR
+  const GPW=PW-.1,GPH=PH*.66,gp=new T3.Mesh(flatG(GPW,GPH,.06,GPW,GPH),M({color:0x2f3c58,metalness:.15,roughness:.45,envMapIntensity:.8}));gp.rotation.y=Math.PI;gp.position.set(0,-PH/2+.05+GPH/2,-ZF-.0012);G.add(gp);
+  const PLH=.43,PLD=.02,PLB=.007;
+  const pl=new T3.ExtrudeGeometry(rr(PW-.022-2*PLB,PLH-2*PLB,.11),{depth:PLD,bevelEnabled:true,bevelThickness:PLB,bevelSize:PLB,bevelSegments:5,curveSegments:32});pl.center();
+  const PLZ=-ZF-(PLD/2+PLB)+.003,plBack=PLZ-(PLD/2+PLB);
+  const plateau=sh(new T3.Mesh(pl,alu));plateau.position.set(0,PH/2-.017-PLH/2,PLZ);G.add(plateau);
+  const ringMat=M({color:0x2a3550,metalness:1,roughness:.22});
+  const x0=PW/2-.155,y0=PH/2-.13,LR=.074,rings=[],lenses=[];
+  [[x0,y0],[x0,y0-.205],[x0-.18,y0-.1025]].forEach(([x,y])=>{rings.push(new T3.CylinderGeometry(LR,LR*1.02,.014,48).rotateX(Math.PI/2).translate(x,y,plBack-.006));lenses.push(new T3.CircleGeometry(LR*.86,48).rotateY(Math.PI).translate(x,y,plBack-.0145));});
+  G.add(sh(new T3.Mesh(merge(rings),ringMat),true,false));G.add(new T3.Mesh(merge(lenses),lensMat));
+  const fl=new T3.Mesh(new T3.CircleGeometry(.03,32),M({color:0xf3e9cf,roughness:.3,emissive:0x221d10}));fl.rotation.y=Math.PI;fl.position.set(-PW/2+.13,y0,plBack-.0008);G.add(fl);
+  const ld=new T3.Mesh(new T3.CircleGeometry(.036,32),M({color:0x07070a,roughness:.1}));ld.rotation.y=Math.PI;ld.position.set(-PW/2+.13,y0-.205,plBack-.0008);G.add(ld);
+  // buttons, antenna bands, port, speaker grille
+  const pill=(len,dep,side)=>box(.028,len,dep,.0125,.0012).rotateY(side*Math.PI/2);
+  const ccMat=M({color:0x15161a,metalness:.3,roughness:.08});
+  const bts=[[pill(.19,.0034,1),.3,1],[pill(.07,.0034,-1),.46,-1],[pill(.13,.0034,-1),.3,-1],[pill(.13,.0034,-1),.14,-1]].map(([g,y,s])=>g.translate(s*(PW/2-.0016),y,0));
+  G.add(sh(new T3.Mesh(merge(bts),alu),true,false));
+  G.add(new T3.Mesh(pill(.11,.0026,1).translate(PW/2-.0016,-.16,0),ccMat));
+  const ant=[];[[1,.64],[1,-.62],[-1,.64],[-1,-.62]].forEach(([s,y])=>ant.push(box(.0016,.0036,PT-.016,.0005,0,s*(PW/2-.0006),y,-PT/2+.008)));
+  ant.push(box(.0036,.0016,PT-.016,.0005,0,.22,PH/2-.0006,-PT/2+.008),box(.0036,.0016,PT-.016,.0005,0,-.22,-PH/2+.0006,-PT/2+.008));
+  const dark=M({color:0x050505,roughness:.7});G.add(new T3.Mesh(merge(ant),M({color:0x5d5f65,metalness:.2,roughness:.55})));
+  const holes=[box(.088,.012,.026,.0059,0,0,-PH/2+.0055,-.013)];
+  for(let i=0;i<6;i++)for(const s of [-1,1])holes.push(new T3.CylinderGeometry(.0072,.0072,.012,14).translate(s*(.105+i*.022),-PH/2+.0035,0));
+  G.add(new T3.Mesh(merge(holes),dark));
+  // pentalobe screws either side of the USB-C port
+  const pentas=[-1,1].map(s=>{const g=new T3.Group(),head=new T3.Mesh(new T3.CylinderGeometry(.0074,.0074,.0018,20),[steel,steel,pentaMat]);head.position.y=-.0009;const shaft=new T3.Mesh(new T3.CylinderGeometry(.0042,.0042,.03,12),steelDk);shaft.position.y=.015;g.add(head,shaft);g.userData.x=s*.068;g.position.set(s*.068,-PH/2,.004);G.add(g);return g;});
+  // ---- inside the phone ----
+  const IN=new T3.Group();G.add(IN);
+  const bk=new Map(),put=(g,m)=>{if(!bk.has(m))bk.set(m,[]);bk.get(m).push(g);};
+  // battery cover: one big dark plate with a stepped outline, like the real 17 Pro Max
+  const poly=(pts,rad)=>{const s=new T3.Shape(),n=pts.length;for(let i=0;i<n;i++){const p=pts[i],a=pts[(i+n-1)%n],b=pts[(i+1)%n],da=Math.hypot(a[0]-p[0],a[1]-p[1]),db=Math.hypot(b[0]-p[0],b[1]-p[1]),q=Math.min(rad,da/2,db/2),x1=p[0]+(a[0]-p[0])/da*q,y1=p[1]+(a[1]-p[1])/da*q,x2=p[0]+(b[0]-p[0])/db*q,y2=p[1]+(b[1]-p[1])/db*q;if(i)s.lineTo(x1,y1);else s.moveTo(x1,y1);s.quadraticCurveTo(p[0],p[1],x2,y2);}s.closePath();return s;};
+  const trayShape=poly([[-.11,-.66],[.335,-.66],[.335,.6],[-.34,.6],[-.34,.52],[-.08,.52],[-.08,.15],[-.34,.15],[-.34,-.47],[-.11,-.47]],.028);
+  const trayG=new T3.ExtrudeGeometry(trayShape,{depth:ZT-ZB-.0024,bevelEnabled:true,bevelThickness:.0012,bevelSize:.0012,bevelSegments:2,curveSegments:6});trayG.translate(0,0,ZB+.0012);uvMap(trayG,-.34,-.66,.675,1.26);
+  IN.add(sh(new T3.Mesh(trayG,[trayTop,traySide])));
+  // connector pocket at the left edge, where the screen cables plug in
+  IN.add(sh(new T3.Mesh(box(.29,.38,.004,.012,0,-.215,.335,ZT-.012),pcbMat),false,true));
+  put(box(.022,.05,.003,.002,0,-.215,.43,ZT-.008),gold);put(box(.022,.022,.003,.002,0,-.215,.355,ZT-.008),gold);put(box(.022,.026,.003,.002,0,-.11,.21,ZT-.008),gold);
+  put(box(.06,.05,.0012,.004,0,-.3,.26,ZT-.008),steel);put(box(.05,.04,.0012,.004,0,-.15,.48,ZT-.008),steel);
+  // top: Face ID and front camera bracket, earpiece, flexes and brackets
+  put(box(.69,.19,(ZT-.012)-ZB,.09,0,0,.695,ZB),blackP);
+  put(box(.18,.045,.0009,.004,0,-.2,.635,ZT-.012),flexMat);put(box(.12,.07,.0012,.008,.0004,-.26,.705,ZT-.011),steel);put(box(.07,.03,.003,.003,0,-.12,.72,ZT-.012),blackG);
+  put(box(.16,.09,.0105,.012,.001,.045,.705,ZT-.012),steel);
+  [[-.005,.72,.0055],[.03,.727,.0085],[.088,.716,.0135]].forEach(([x,y,rad])=>{put(cylZ(rad*1.35,.0007,x,y,ZT-.0015,24),blackG);put(new T3.CircleGeometry(rad,24).translate(x,y,ZT-.0004),lensMat);});
+  put(box(.078,.078,.009,.02,.002,.27,.705,ZT-.011),blackP);
+  put(box(.16,.012,.0058,.005,.0008,0,.783,ZT-.0062),meshMat);
+  // bottom: Taptic Engine, loudspeaker, USB-C and small brackets
+  put(box(.69,.13,(ZT-.02)-ZB,.09,0,0,-.725,ZB),blackP);put(box(.23,.2,(ZT-.012)-ZB,.03,0,-.225,-.565,ZB),blackP);
+  put(box(.285,.105,(ZT-.0022)-(ZB+.004),.014,.002,.19,-.722,ZB+.004),blackG);
+  put(flatG(.27,.09,.01,.27,.09).translate(.19,-.722,ZT-.0017),tapMat);
+  put(box(.2,.14,.006,.04,.002,-.225,-.57,ZT-.012),blackG);put(box(.09,.045,.0012,.006,.0004,-.18,-.62,ZT-.006),steel);
+  put(box(.1,.05,.0012,.006,.0004,-.25,-.73,ZT-.019),steel);put(box(.07,.04,.0012,.006,.0004,-.12,-.745,ZT-.019),steel);put(box(.03,.012,.002,.002,0,-.25,-.695,ZT-.019),gold);
+  put(box(.09,.07,.028,.012,.002,0,-.756,-.014),steel);put(box(.1,.03,.007,.006,.001,0,-.712,ZT-.02),steel);
+  // grounding clips, adhesive left on the frame ledge, screws
+  [[.361,.2],[-.361,.62],[.361,-.25],[-.361,-.3]].forEach(([x,y])=>put(box(.006,.016,.004,.001,0,x,y,ZS-.0045),gold));
+  [[.2,.788],[-.2,-.788]].forEach(([x,y])=>put(box(.016,.006,.004,.001,0,x,y,ZS-.0045),gold));
+  const adh=rr(PW-2*(RIM+.0006),PH-2*(RIM+.0006),PR-RIM-.0006);adh.holes.push(rr(PW-2*(WALL-.002),PH-2*(WALL-.002),PR-WALL+.002,0,0,new T3.Path()));
+  put(new T3.ShapeGeometry(adh,24).translate(0,0,ZS+.0002),blackP);
+  const cs=screwG(.0045,.0012),ts=screwG(.0058,.001);
+  [[-.3,.705,ZT-.0098],[-.22,.705,ZT-.0098],[-.02,.665,ZT-.0015],[.11,.745,ZT-.0015],[-.21,-.62,ZT-.0048],[-.15,-.62,ZT-.0048],[-.285,-.73,ZT-.0178],[-.215,-.73,ZT-.0178],[-.045,-.712,ZT-.013],[.045,-.712,ZT-.013],[.06,-.69,ZT-.0022],[.32,-.69,ZT-.0022]].forEach(([x,y,z])=>put(cs.clone().translate(x,y,z),crossMat));
+  [[.05,.4],[.24,.24],[.31,.575],[.31,-.635],[-.09,-.635],[-.315,.575]].forEach(([x,y])=>put(ts.clone().translate(x,y,ZT),torxMat));
+  bk.forEach((list,m)=>{IN.add(sh(new T3.Mesh(merge(list),m),m!==crossMat&&m!==torxMat&&m!==lensMat&&m!==tapMat,true));});
+  // removable parts: two cowlings and their screws, battery flex
+  const mk=(g,m,b)=>{const o=sh(new T3.Mesh(g,m));o.userData.b=b;o.position.copy(b);IN.add(o);return o;};
+  const dCowl=mk(box(.07,.16,.0012,.008,.0003),steel,V(-.21,.39,ZT-.0022)),bCowl=mk(box(.048,.046,.0012,.006,.0003),steel,V(-.105,.21,ZT-.0022));
+  const dScrew=mk(screwG(.0045,.0014),crossMat,V(-.21,.457,ZT-.001)),bScrew=mk(screwG(.0045,.0014),crossMat,V(-.091,.224,ZT-.001));
+  const headG=w=>new T3.BoxGeometry(.026,w+.004,.0026),headM=[steelDk,steelDk,steelDk,steelDk,steel,gold];
+  const bFlex=new T3.Group();bFlex.position.set(-.08,.21,ZT-.0048);
+  bFlex.add(sh(new T3.Mesh(box(.032,.028,.0006,.002,0,-.016,0,-.0003),flexMat)),sh(new T3.Mesh(headG(.028),headM)));bFlex.children[1].position.set(-.03,0,.0012);IN.add(bFlex);
+  // ---- the screen assembly: cover glass + OLED + touch, one part ----
+  const mkP=()=>{const SW=LOW?640:768,SH=Math.round(SW*DH/DW),c=document.createElement('canvas');c.width=SW;c.height=SH;const t=new T3.CanvasTexture(c);t.encoding=T3.sRGBEncoding;t.anisotropy=aniso;return {ctx:c.getContext('2d'),SW,SH,tex:t,crk:makeCracks(SW,SH)};};
+  const Po=mkP(),Pn=mkP();
+  const front=P=>{const m=new T3.MeshPhysicalMaterial({color:0x000000,emissive:0xffffff,emissiveMap:P.tex,roughness:.04,metalness:0,clearcoat:1,clearcoatRoughness:.03,reflectivity:.6});m.toneMapped=false;m.polygonOffset=true;m.polygonOffsetFactor=-1;m.polygonOffsetUnits=-2;return m;};
+  const gOld=front(Po),gNew=front(Pn);
+  const GT=DT*.56,clipG=[];
+  [[-.2,DH/2-.0015,.03,.007],[.2,DH/2-.0015,.03,.007],[DW/2-.0015,.42,.007,.03],[DW/2-.0015,-.2,.007,.03],[-.12,-DH/2+.0015,.03,.007],[.12,-DH/2+.0015,.03,.007]].forEach(([x,y,w,h])=>clipG.push(box(w,h,.0012,.001,0,x,y,-DT/2+.0004)));
+  const clipGeo=merge(clipG);
+  const mkDisplay=fm=>{const g=new T3.Group();
+    g.add(sh(new T3.Mesh(box(DW,DH,GT,DR,.0013,0,0,DT/2-GT),edgeMat)));
+    g.add(sh(new T3.Mesh(box(DW-.0026,DH-.0026,DT-GT-.0002,DR-.0013,.0004,0,0,-DT/2+.0002),steelDk)));
+    g.add(sh(new T3.Mesh(clipGeo,steel),true,false));
+    const f=new T3.Mesh(flatG(DW-.0028,DH-.0028,DR-.0014,DW,DH),fm);f.position.z=DT/2+.0003;g.add(f);
+    const b=new T3.Mesh(flatG(DW-.006,DH-.006,DR-.003,DW,DH).rotateY(Math.PI),backMat);b.position.z=-DT/2-.0002;b.receiveShadow=true;g.add(b);
+    G.add(g);return g;};
+  const dOld=mkDisplay(gOld),dNew=mkDisplay(gNew);dNew.visible=false;
+  // flex cables: ribbons recomputed every frame from the screen's position
+  const RK=31,Yv=V(0,1,0),Zv=V(0,0,1);
+  const ribbon=w=>{const n=(RK+1)*2,g=new T3.BufferGeometry(),pos=new Float32Array(n*3),nor=new Float32Array(n*3),idx=[];
+    for(let i=0;i<RK;i++){const a=i*2;idx.push(a,a+2,a+1,a+1,a+2,a+3);}
+    g.setAttribute('position',new T3.BufferAttribute(pos,3));g.setAttribute('normal',new T3.BufferAttribute(nor,3));g.setAttribute('uv',new T3.BufferAttribute(new Float32Array(n*2),2));g.setIndex(idx);
+    const m=sh(new T3.Mesh(g,flexMat));m.frustumCulled=false;IN.add(m);const head=sh(new T3.Mesh(headG(w),headM));IN.add(head);
+    const pts=[...Array(RK+1)].map(()=>V());return {w,m,g,pos,nor,head,pts};};
+  const RO=[ribbon(.056),ribbon(.026)],RN=[ribbon(.056),ribbon(.026)],FY=[.43,.355];
+  const crA=new T3.CatmullRomCurve3([V(),V(),V(),V(),V(),V()],false,'centripetal'),crB=new T3.CatmullRomCurve3([V(),V(),V(),V(),V()],false,'centripetal');
+  const tA=V(),tB=V(),wv=V(),nv=V(),xv=V(),wd=V(),mb=new T3.Matrix4();
+  const flex=(R,D,y,lc,kd)=>{
+    D.updateMatrix();const dm=D.matrix;
+    const E=crA.points[5].set(-DW/2+.004,y,-DT/2-.0003).applyMatrix4(dm),Q=crA.points[4].set(-DW/2-.008,y,-DT/2-.004).applyMatrix4(dm);
+    if(Q.x<-.378&&Q.z<.0455)Q.z=.0455;
+    crA.points[0].set(-.215+.004*lc,y,ZT-.0048+.009*lc);crA.points[1].set(-.29,y,ZT-.0025+.004*lc);crA.points[2].set(-.345,y,ZT-.0022);crA.points[3].set(-.367,y,ZS+.005);
+    for(let i=0;i<=RK;i++)crA.getPoint(i/RK,R.pts[i]);
+    if(kd>0){
+      const b=crB.points;b[0].set(-DW/2+.03,y,-DT/2-.045);b[1].set(-DW/2-.012,y,-DT/2-.04);b[2].set(-DW/2-.024,y,-DT/2-.014);b[3].set(-DW/2-.008,y,-DT/2-.004);b[4].set(-DW/2+.004,y,-DT/2-.0003);
+      b.forEach(p=>p.applyMatrix4(dm));for(let i=0;i<=RK;i++){crB.getPoint(i/RK,tB);R.pts[i].lerp(tB,kd);}
+    }
+    wd.copy(Yv).lerp(tB.copy(Yv).applyQuaternion(D.quaternion),kd).normalize();
+    const P=R.pts,h=R.w/2;
+    for(let i=0;i<=RK;i++){
+      if(i<RK)tA.subVectors(P[i+1],P[i]);else tA.subVectors(P[i],P[i-1]);tA.normalize();
+      wv.copy(wd).addScaledVector(tA,-tA.dot(wd)).normalize();nv.crossVectors(wv,tA).normalize();
+      const p=P[i],o=i*6;R.pos[o]=p.x+wv.x*h;R.pos[o+1]=p.y+wv.y*h;R.pos[o+2]=p.z+wv.z*h;R.pos[o+3]=p.x-wv.x*h;R.pos[o+4]=p.y-wv.y*h;R.pos[o+5]=p.z-wv.z*h;
+      R.nor[o]=R.nor[o+3]=nv.x;R.nor[o+1]=R.nor[o+4]=nv.y;R.nor[o+2]=R.nor[o+5]=nv.z;
+    }
+    R.g.attributes.position.needsUpdate=true;R.g.attributes.normal.needsUpdate=true;
+    tA.subVectors(P[1],P[0]).normalize().negate();wv.copy(wd).addScaledVector(tA,-tA.dot(wd)).normalize();nv.crossVectors(tA,wv);
+    mb.makeBasis(tA,wv,nv);R.head.quaternion.setFromRotationMatrix(mb);R.head.position.copy(P[0]).addScaledVector(nv,.0012);
+  };
+  // scan beam for the diagnosis
+  const canvasTex=(w,h,draw)=>tex(w,h,draw);
+  const beam=new T3.Group();
+  beam.add(new T3.Mesh(new T3.PlaneGeometry(DW*1.08,.008),new T3.MeshBasicMaterial({color:0xff4048,transparent:true,opacity:.95,blending:T3.AdditiveBlending,depthWrite:false})));
+  const haze=new T3.Mesh(new T3.PlaneGeometry(DW*1.08,.16),new T3.MeshBasicMaterial({map:canvasTex(8,64,(x,w,h)=>{const g=x.createLinearGradient(0,0,0,h);g.addColorStop(0,'rgba(224,36,43,0)');g.addColorStop(.85,'rgba(224,36,43,.55)');g.addColorStop(1,'rgba(224,36,43,0)');x.fillStyle=g;x.fillRect(0,0,w,h);}),transparent:true,blending:T3.AdditiveBlending,depthWrite:false}));haze.position.y=.08;beam.add(haze);
+  beam.position.z=ZF+.012;beam.visible=false;G.add(beam);
+  // sparks when the repair is done
+  const N=200,spos=new Float32Array(N*3),vel=[],sg=new T3.BufferGeometry();sg.setAttribute('position',new T3.BufferAttribute(spos,3));
+  const sm=new T3.PointsMaterial({color:0xff5a5a,size:.03,transparent:true,opacity:0,depthWrite:false,blending:T3.AdditiveBlending});scene.add(new T3.Points(sg,sm));
+  const burst=()=>{for(let i=0;i<N;i++){spos.set([0,0,.15],i*3);const a=Math.random()*Math.PI*2,b=Math.random()*Math.PI-.4,s=1+Math.random()*2.6;vel[i]=[Math.cos(a)*Math.cos(b)*s,Math.sin(b)*s+.7,Math.sin(a)*Math.cos(b)*s];}sm.opacity=1;sg.attributes.position.needsUpdate=true;};
+  // screens: paint once the font and logo are ready
+  let lastMode='',lastSweep=-1;
+  const refresh=()=>{paintScreen(Po,'cracked');lastMode='';};
+  refresh();if(!(LOGO.complete&&LOGO.naturalWidth))LOGO.addEventListener('load',refresh);
+  if(document.fonts&&document.fonts.load)Promise.all([document.fonts.load('800 140px Archivo'),document.fonts.load('600 28px Inter')]).then(refresh,()=>{});
+  // camera poses: [rotX, rotY, focus x,y,z (phone space), landscape hw,hh,sx,sy, portrait hw,hh,sx,sy]
+  const P_IN=[.07,-.5,0,0,0,.62,1.12,.71,.53,.6,2.15,.5,.5],P_FACE=[.04,-.12,0,0,0,.52,1.04,.68,.53,.52,1.95,.5,.58];
+  const P_BOT=[-.62,-.32,0,-.78,0,.34,.36,.72,.5,.42,.62,.5,.56],P_MID=[.18,-.36,-.1,0,.08,.8,1.05,.7,.52,.78,1.7,.5,.56],P_OPEN=[.34,-.52,-.2,0,.15,.95,1,.7,.52,.82,1.3,.5,.56];
+  const P_POC=[.5,-.3,-.18,.34,.03,.3,.32,.62,.52,.34,.5,.5,.56],P_SWAP=[.3,-.48,-.25,.05,.2,1.08,1.08,.68,.52,.95,1.5,.5,.56],P_END=[.07,-.12,0,0,0,.62,1.12,.71,.53,.6,2.15,.5,.5];
+  const KF=[[0,P_IN],[.9,P_FACE],[1.8,P_FACE],[2.1,P_BOT],[2.45,P_BOT],[2.75,P_MID],[3.2,P_OPEN],[3.6,P_OPEN],[3.85,P_POC],[4.5,P_POC],[4.9,P_SWAP],[5.95,P_SWAP],[6.2,P_POC],[7.0,P_POC],[7.6,P_FACE],[8.9,P_FACE],[TMAX,P_END]];
+  const PO={};
+  const pose=(T,portrait)=>{let i=0;while(i<KF.length-2&&T>KF[i+1][0])i++;const a=KF[i][1],b=KF[i+1][1],f=ease(seg(T,KF[i][0],KF[i+1][0])),L=j=>lerp(a[j],b[j],f),o=portrait?9:5;
+    PO.rx=L(0);PO.ry=L(1);PO.fx=L(2);PO.fy=L(3);PO.fz=L(4);PO.hw=L(o);PO.hh=L(o+1);PO.sx=L(o+2);PO.sy=L(o+3);return PO;};
+  const pH=V(),pA=V(),qH=new T3.Quaternion(),qA=new T3.Quaternion(),qF=new T3.Quaternion(),qR=new T3.Quaternion();
+  const OFF_L=V(-1,2.3,.4),OFF_P=V(-2.3,.85,.6),OFF_NEW=V(1.9,.75,.65),camL=V(),invG=new T3.Matrix4(),wf=V();
+  const hinge=(th,lift,P,Q)=>{const hx=-DW/2-.002*Math.min(1,lift/.016),hz=ZS+lift,c=Math.cos(th),s=Math.sin(th);P.set(hx+DW/2*c-DT/2*s,0,hz+DW/2*s+DT/2*c);Q.setFromAxisAngle(Yv,-th);};
+  const faceQ=(roll,Q)=>{qF.setFromUnitVectors(Zv,camL);qR.setFromAxisAngle(camL,roll);Q.multiplyQuaternions(qR,qF);};
+  // overlay hooks
+  const L={};$$('#stage .lb').forEach(el=>{L[el.dataset.l]=el;el._w=el.offsetWidth||120;});
+  const AD=V(DW*.45,DH*.3,DT/2),A={battery:V(.1,-.1,ZT),faceid:V(.06,.72,ZT),taptic:V(.19,-.72,ZT),conn:V(-.215,.43,ZT),bconn:V(-.11,.21,ZT)};
+  const chs=$$('#stage .ch'),hud=$('#hud'),hudB=$$('#hud b'),hudD=$$('#hud>div'),cue=$('#cue');
+  const tmp=V();
+  let pS=0,curC=0,lastT=-1,fired=false,mxS=0,myS=0,sW=0,sH=0;
+  const place=(lb,v,show,W,H)=>{
+    if(!lb)return;
+    if(!show){if(lb._on){lb.style.opacity='0';lb._on=0;}return;}
+    tmp.copy(v).project(cam);
+    let x=(tmp.x*.5+.5)*W+26;const y=(-tmp.y*.5+.5)*H-14;
+    x=Math.min(Math.max(10,x),W-lb._w-10);
+    lb.style.transform='translate('+x.toFixed(1)+'px,'+y.toFixed(1)+'px)';
+    if(!lb._on){lb.style.opacity='1';lb._on=1;}
+  };
+  const wp=v=>wv.copy(v).applyMatrix4(G.matrixWorld);
+  const cowl=(m,f,dx,dy,dz)=>{m.visible=f<.995;if(!m.visible)return;m.position.copy(m.userData.b).add(tmp.set(dx,dy,dz).multiplyScalar(f));m.rotation.set(f*.5,0,f*.9);m.scale.setScalar(1-.85*f);};
+  const screw=(m,u,f)=>{m.visible=f<.995;if(!m.visible)return;m.position.copy(m.userData.b).add(tmp.set(.03*f,.1*f,u*.0035+.16*f));m.rotation.set(0,0,-u*Math.PI*5);m.scale.setScalar(1-.9*f);};
+  function tick(dt,time,p,W,H){
+    if(W!==sW||H!==sH){sW=W;sH=H;r.setSize(W,H,false);cam.aspect=W/Math.max(1,H);cam.updateProjectionMatrix();U.uRes.value.set(W,H);}
+    pS+=(p-pS)*Math.min(1,dt*6);if(Math.abs(p-pS)<.0002)pS=p;
+    const T=pS<.05?0:pS>.95?TMAX:(pS-.05)/.9*TMAX;
+    const asp=cam.aspect,k=pose(T,asp<1.1),idle=clamp(1-seg(T,0,.9)+seg(T,8.9,9.6));
+    mxS+=(mx-mxS)*.05;myS+=(my-myS)*.05;
+    let ry=k.ry+mxS*.3*idle+Math.sin(time*.55)*.06*idle;const rx=k.rx+myS*.12*idle;
+    if(T>8.95)ry+=easeOut(seg(T,8.95,TMAX))*Math.PI*2;
+    G.rotation.set(rx,ry,0);G.position.y=Math.sin(time*1.1)*.025*idle;
+    // the camera frames a point that turns with the phone
+    const ax=1-Math.abs(2*k.sx-1),ay=1-Math.abs(2*k.sy-1),camZ=Math.max(k.hh/(TANH*ay),k.hw/(TANH*asp*ax));
+    wf.set(k.fx,k.fy,k.fz).applyEuler(G.rotation);
+    const camX=wf.x-(2*k.sx-1)*camZ*TANH*asp,camY=wf.y+(2*k.sy-1)*camZ*TANH;
+    cam.position.set(camX,camY,wf.z+camZ);cam.lookAt(camX,camY,wf.z);const nr=Math.max(.05,camZ-2.6),fr=camZ+3.2;if(Math.abs(cam.near-nr)>.01||Math.abs(cam.far-fr)>.05){cam.near=nr;cam.far=fr;cam.updateProjectionMatrix();}cam.updateMatrixWorld();
+    G.updateMatrixWorld(true);camL.copy(cam.position).applyMatrix4(invG.copy(G.matrixWorld).invert()).normalize();
+    // pentalobe screws out (and back in at the end)
+    const sOut=T<5?ease(seg(T,2.0,2.4)):1-ease(seg(T,7.6,7.78)),sFly=T<5?seg(T,2.4,2.6):1-seg(T,7.5,7.6);
+    pentas.forEach((s,i)=>{s.visible=sFly<.995;if(!s.visible)return;s.position.set(s.userData.x,-PH/2-sOut*.03-sFly*sFly*.2,.004+sFly*.08);s.rotation.set(0,sOut*Math.PI*6*(i?1:-1),0);s.scale.setScalar(1-sFly*.9);});
+    // lift the screen straight up, swing it over the left edge like a book
+    const lift=(T<5?ease(seg(T,2.45,2.6)):1-ease(seg(T,7.45,7.55)))*.016;
+    const th=OPEN*(T<5?ease(seg(T,2.55,3.2)):1-ease(seg(T,7.0,7.5)));
+    IN.visible=T>2.44&&T<7.56;
+    dOld.visible=T<5.66;
+    if(dOld.visible){
+      if(T<4.8)hinge(th,lift,dOld.position,dOld.quaternion);
+      else{hinge(OPEN,.016,pH,qH);const kk=ease(seg(T,4.9,5.62));faceQ(.3,qA);pA.copy(pH).add(asp<1.1?OFF_P:OFF_L);dOld.position.lerpVectors(pH,pA,kk);dOld.position.z+=Math.sin(Math.PI*kk)*.12;dOld.quaternion.copy(qH).slerp(qA,ease(seg(T,4.78,5.12)));}
+    }
+    dNew.visible=T>5.12;
+    if(dNew.visible){
+      if(T<6.0){hinge(OPEN,.016,pH,qH);const kk=seg(T,5.15,6.0);faceQ(-.22,qA);pA.copy(pH).add(OFF_NEW);dNew.position.lerpVectors(pA,pH,easeOut(kk));dNew.position.z+=Math.sin(Math.PI*kk)*.18;dNew.quaternion.copy(qA).slerp(qH,ease(kk));}
+      else hinge(th,lift,dNew.position,dNew.quaternion);
+    }
+    if(IN.visible){
+      // cowlings off, battery unplugged first, then the screen and front sensors
+      const ramp=(a,b,c,d)=>T<c?ease(seg(T,a,b)):1-ease(seg(T,c,d));
+      cowl(dCowl,ramp(3.98,4.15,6.65,6.8),.06,.17,.22);cowl(bCowl,ramp(4.02,4.18,6.55,6.68),.09,.15,.24);
+      screw(dScrew,ramp(3.8,3.95,6.83,6.92),ramp(3.95,4.08,6.75,6.83));screw(bScrew,ramp(3.83,3.98,6.7,6.8),ramp(3.98,4.1,6.62,6.7));
+      bFlex.rotation.y=.5*(T<5?ease(seg(T,4.15,4.3)):1-ease(seg(T,6.42,6.55)));
+      RO.forEach((R,i)=>{R.m.visible=R.head.visible=dOld.visible;if(dOld.visible)flex(R,dOld,FY[i],ease(seg(T,4.3+i*.08,4.45+i*.07)),ease(seg(T,4.75,4.95)));});
+      RN.forEach((R,i)=>{R.m.visible=R.head.visible=dNew.visible;if(dNew.visible)flex(R,dNew,FY[i],1-ease(seg(T,6.18,6.32)),1-ease(seg(T,6.0,6.22)));});
+    }
+    // diagnosis scan
+    beam.visible=T>.9&&T<1.8;
+    if(beam.visible){const s=seg(T,.95,1.75);beam.position.y=lerp(DH/2,-DH/2,s<.5?ease(s*2):1-ease((s-.5)*2));haze.position.y=s<.5?.08:-.08;}
+    // the new screen powers on
+    let mode='off',sweep=null;gNew.emissiveIntensity=1;
+    if(T>=7.95&&T<8.35){mode='boot';gNew.emissiveIntensity=ease(seg(T,7.95,8.2));}
+    else if(T>=8.35){mode='fixed';if(T<8.9)sweep=Math.round(seg(T,8.4,8.85)*1.3*120)/120;}
+    const sw=sweep===null?-1:sweep;
+    if(dNew.visible&&(mode!==lastMode||sw!==lastSweep)){paintScreen(Pn,mode,sweep);lastMode=mode;lastSweep=sw;}
+    if(T>=8.95&&!fired){burst();fired=true;}else if(T<8.9)fired=false;
+    if(sm.opacity>0){sm.opacity=Math.max(0,sm.opacity-dt*.6);for(let i=0;i<N;i++){vel[i][1]-=dt*2.2;spos[i*3]+=vel[i][0]*dt;spos[i*3+1]+=vel[i][1]*dt;spos[i*3+2]+=vel[i][2]*dt;}sg.attributes.position.needsUpdate=true;}
+    G.updateMatrixWorld(true);
+    // labels
+    const inL=T>3.0&&T<3.62;
+    place(L.battery,wp(A.battery),inL,W,H);place(L.faceid,wp(A.faceid),inL,W,H);place(L.taptic,wp(A.taptic),inL,W,H);
+    place(L.conn,wp(A.conn),T>3.0&&T<4.55,W,H);place(L.bconn,wp(A.bconn),T>3.62&&T<4.55,W,H);
+    place(L.old,wv.copy(AD).applyMatrix4(dOld.matrixWorld),dOld.visible&&T>4.95&&T<5.45,W,H);
+    place(L.new,wv.copy(AD).applyMatrix4(dNew.matrixWorld),dNew.visible&&T>5.5&&T<5.92,W,H);
+    // story text and progress
+    const c=T<.6?0:T<1.8?1:T<3.4?2:T<4.65?3:T<6.4?4:T<7.8?5:T<8.9?6:7;
+    if(c!==curC){chs.forEach((el,i)=>el.classList.toggle('on',i===c));curC=c;hud.classList.toggle('on',c>0&&c<7);}
+    if(T!==lastT){STEPS.forEach((s,i)=>{hudB[i].style.transform='scaleX('+seg(T,s[0],s[1]).toFixed(3)+')';hudD[i].classList.toggle('act',T>=s[0]&&T<s[1]);});lastT=T;}
+    cue.classList.toggle('off',pS>.012);
+    // background follows the phone
+    wv.set(0,0,0).applyMatrix4(G.matrixWorld).project(cam);U.uC.value.set(wv.x*.5+.5,wv.y*.5+.5);
+    U.uT.value=time;U.uM.value.set(mxS,-myS);U.uP.value=T>=8.95?ease(seg(T,8.95,9.4))*(1-.5*seg(T,9.4,TMAX)):0;
+    r.clear();r.render(bgS,bgC);r.clearDepth();r.render(scene,cam);
+  }
+  return {tick};
+}
+if(RM||!window.THREE)html.classList.add('no3d');
+else{try{hero=initHero();}catch(err){hero=null;html.classList.add('no3d');if(window.console)console.warn('3D hero off',err);}}
+if(hero)safe('heroIO',()=>{const hIO=new IntersectionObserver(es=>{heroVis=es[0].isIntersecting;});hIO.observe(track);});
+measure();
+
+/* "Watch it get fixed" plays the hero by scrolling through it */
+safe('play',()=>{
+  const play=$('#play');if(!play)return;
+  const inOut=k=>k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
+  play.addEventListener('click',()=>{
+    const end=hb.top+hb.h-stage.clientHeight;
+    if(lenis){lenis.scrollTo(end,{duration:9,easing:inOut});return;}
+    const st=window.scrollY,t0=performance.now(),D=9000;let stop=false;const halt=()=>{stop=true;};
+    addEventListener('wheel',halt,{once:true,passive:true});addEventListener('touchstart',halt,{once:true,passive:true});
+    const s=now=>{if(stop)return;const k=clamp((now-t0)/D);window.scrollTo(0,st+(end-st)*inOut(k));if(k<1)requestAnimationFrame(s);};
+    requestAnimationFrame(s);
+  });
+});
+
+
+/* reviews: swipe, drag or scroll sideways; drifts on its own when left alone */
+safe('reviews',()=>{
+  const mq=$('.mq'),t=$('.mq-t');if(!mq||!t)return;
+  let hold=0,drag=null,moved=false,acc=0,vis=false,lt=performance.now();
+  const half=()=>t.scrollWidth/2;
+  const wrap=()=>{const h=half();if(h<10)return;if(mq.scrollLeft>=h)mq.scrollLeft-=h;else if(mq.scrollLeft<=0)mq.scrollLeft+=h;};
+  const pause=ms=>{hold=performance.now()+ms;};
+  mq.addEventListener('scroll',wrap,{passive:true});
+  ['wheel','touchstart','touchmove','keydown','focusin'].forEach(e=>mq.addEventListener(e,()=>pause(2600),{passive:true}));
+  mq.addEventListener('mouseenter',()=>pause(1e9));mq.addEventListener('mouseleave',()=>pause(600));
+  mq.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button!==0)return;drag={x:e.clientX,s:mq.scrollLeft};moved=false;});
+  addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x;if(!moved&&Math.abs(dx)>5){moved=true;mq.classList.add('dragging');}if(moved)mq.scrollLeft=drag.s-dx;});
+  addEventListener('pointerup',()=>{if(!drag)return;drag=null;mq.classList.remove('dragging');});
+  mq.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){mq.scrollBy({left:300,behavior:'smooth'});}else if(e.key==='ArrowLeft'){mq.scrollBy({left:-300,behavior:'smooth'});}});
+  new IntersectionObserver(es=>{vis=es[0].isIntersecting;}).observe(mq);
+  const step=now=>{requestAnimationFrame(step);const dt=Math.min(.05,(now-lt)/1000);lt=now;if(RM||!vis||drag||now<hold)return;acc+=dt*42;const n=Math.floor(acc);if(n){acc-=n;mq.scrollLeft+=n;}};
+  requestAnimationFrame(step);
+});
+
+/* footer wordmark: aura follows the cursor; lights up on its own on touch screens */
+safe('giant',()=>{
+  const g=$('#giant');if(!g)return;
+  if(FINE)g.addEventListener('pointermove',e=>{const r=g.getBoundingClientRect();g.style.setProperty('--gx',(e.clientX-r.left)+'px');g.style.setProperty('--gy',(e.clientY-r.top)+'px');});
+  else new IntersectionObserver(es=>{g.classList.toggle('lit',es[0].isIntersecting);},{threshold:.6}).observe(g);
+});
+
+/* timed repair: play only on screen, count the clock up to 2:53 once */
+safe('timed',()=>{
+  const v=$('#tvid'),n=$('#clockN');if(!v)return;
+  let counted=false;
+  new IntersectionObserver(es=>{const on=es[0].isIntersecting;if(on){const p=v.play();if(p&&p.catch)p.catch(()=>{});}else v.pause();},{threshold:.25}).observe(v);
+  if(!n||RM)return;
+  new IntersectionObserver(es=>{if(!es[0].isIntersecting||counted)return;counted=true;const total=173,t0=performance.now(),D=1600;n.textContent='0:00';
+    const step=now=>{const k=Math.min(1,(now-t0)/D),e=1-Math.pow(1-k,3),s=Math.round(total*e);n.textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');if(k<1)requestAnimationFrame(step);};requestAnimationFrame(step);},{threshold:.6}).observe(n);
+});
+/* one loop for everything that follows the scroll */
+let last=performance.now();
+function loop(now){
+  requestAnimationFrame(loop);
+  const dt=Math.min(Math.max((now-last)/1000,0),.05);last=now;
+  if(lenis)lenis.raf(now);
+  const y=window.scrollY,vh=innerHeight,W=stage.clientWidth,H=stage.clientHeight;
+  const sr=stepsEl&&!RM?stepsEl.getBoundingClientRect():null;
+  navTick(y,H);
+  if(hero&&heroVis){try{hero.tick(dt,now/1000,clamp((y-hb.top)/Math.max(1,hb.h-H)),W,H);}catch(err){hero=null;html.classList.add('no3d');measure();if(window.console)console.warn('3D hero stopped',err);}}
+  if(sr&&rail&&sr.bottom>0&&sr.top<vh)rail.style.transform='scaleY('+clamp((vh*.55-sr.top)/sr.height).toFixed(4)+')';
+  if(curTick)curTick();
+}
+requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>

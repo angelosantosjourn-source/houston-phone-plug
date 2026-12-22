@@ -167,6 +167,14 @@ h2{font-size:clamp(40px,6.2vw,104px)}
   .cue i{height:22px}
   .no3d .fb{right:50%;top:50%;height:40vh;transform:translate(50%,-46%) rotate(3deg)}
 }
+@media (max-aspect-ratio:11/10){
+  .no3d .stage{height:auto;min-height:0;display:flex;flex-direction:column;align-items:center;padding:calc(104px + env(safe-area-inset-top)) 20px 56px}
+  .no3d .ch:not(.c0){display:none}
+  .no3d .ch.c0{position:static;display:contents}
+  .no3d .ch.c0>.top{order:1;width:100%}
+  .no3d .fb{order:2;position:relative;right:auto;top:auto;height:auto;width:min(80vw,360px);margin:26px auto 30px;transform:rotate(2.5deg)}
+  .no3d .ch.c0>.bot{order:3;width:100%}
+}
 @media (max-width:400px){.hud div{font-size:9px}}
 @media (max-height:520px) and (min-aspect-ratio:11/10){.h1{font-size:clamp(40px,6vw,64px)}.ch .t{font-size:clamp(26px,3.6vw,40px)}.ch .s{display:none}.ch .ctas{margin-top:18px}.hud{display:none}}
 </style>
